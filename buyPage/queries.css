@@ -1,0 +1,347 @@
+/* =========================================
+   RESPONSIVE QUERIES
+   ========================================= */
+
+/* Large Desktop (1200px and below) */
+@media (max-width: 1200px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .navbar-glass-progress {
+        max-width: 400px;
+    }
+}
+
+/* Tablet Landscape (992px and below) */
+@media (max-width: 992px) {
+    .checkout-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .checkout-summary-card {
+        position: static;
+    }
+
+    .navbar-glass-progress {
+        display: none;
+    }
+
+    .navbar-glass-inner {
+        height: 64px;
+    }
+
+    .checkout-main {
+        padding-top: 100px;
+    }
+
+    .product-info-box {
+        padding: 32px;
+    }
+
+    .product-title {
+        font-size: 2rem;
+    }
+
+    .guarantee-box {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .guarantee-item {
+        padding: 16px;
+    }
+}
+
+/* Tablet Portrait (768px and below) */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .navbar-glass-inner {
+        height: 60px;
+        padding: 0 16px;
+    }
+
+    .logo-link {
+        font-size: 1.15rem;
+    }
+
+    .btn-cancel-nav span {
+        display: none;
+    }
+
+    .btn-cancel-nav {
+        padding: 8px 12px;
+    }
+
+    .checkout-main {
+        padding-top: 90px;
+        padding-bottom: 60px;
+    }
+
+    .product-info-box {
+        padding: 24px;
+        border-radius: var(--border-radius-lg);
+    }
+
+    .product-title {
+        font-size: 1.7rem;
+    }
+
+    .product-desc {
+        font-size: 0.95rem;
+        margin-bottom: 24px;
+    }
+
+    .checkout-summary-card {
+        padding: 24px;
+        border-radius: var(--border-radius-lg);
+    }
+
+    .summary-header h3 {
+        font-size: 1.15rem;
+    }
+
+    .summary-line.total span:last-child {
+        font-size: 1.4rem;
+    }
+
+    .guarantee-box {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .path-list {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-methods {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+    }
+
+    .payment-content {
+        padding: 12px 6px;
+    }
+
+    .payment-content i {
+        font-size: 1.1rem;
+    }
+
+    .payment-content span {
+        font-size: 0.72rem;
+    }
+
+    .toast-container {
+        top: 80px;
+        right: 16px;
+        left: 16px;
+    }
+
+    .toast {
+        min-width: auto;
+        max-width: none;
+    }
+
+    .modal-box {
+        padding: 32px 24px;
+    }
+}
+
+/* Mobile Large (576px and below) */
+@media (max-width: 576px) {
+    .navbar-glass-inner {
+        padding: 0 14px;
+    }
+
+    .logo-link {
+        font-size: 1.05rem;
+    }
+
+    .logo-dot {
+        width: 8px;
+        height: 8px;
+    }
+
+    .back-link {
+        font-size: 0.85rem;
+        padding: 6px 12px;
+    }
+
+    .product-info-box {
+        padding: 20px;
+    }
+
+    .product-badge {
+        font-size: 0.7rem;
+        padding: 5px 12px;
+    }
+
+    .product-title {
+        font-size: 1.45rem;
+        letter-spacing: -0.5px;
+    }
+
+    .product-desc {
+        font-size: 0.9rem;
+    }
+
+    .checkout-summary-card {
+        padding: 20px;
+    }
+
+    .summary-divider::before,
+    .summary-divider::after {
+        display: none;
+    }
+
+    .billing-content {
+        padding: 10px 6px;
+    }
+
+    .billing-title {
+        font-size: 0.82rem;
+    }
+
+    .billing-sub,
+    .badge-save {
+        font-size: 0.62rem;
+    }
+
+    .summary-line {
+        font-size: 0.88rem;
+    }
+
+    .summary-line.total {
+        font-size: 1rem;
+    }
+
+    .summary-line.total span:last-child {
+        font-size: 1.3rem;
+    }
+
+    .btn-checkout {
+        padding: 14px;
+        font-size: 0.95rem;
+    }
+
+    .path-item {
+        padding: 14px;
+    }
+
+    .path-item span {
+        font-size: 0.88rem;
+    }
+
+    .guarantee-item {
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .guarantee-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .guarantee-item h4 {
+        font-size: 0.9rem;
+    }
+
+    .guarantee-item p {
+        font-size: 0.78rem;
+    }
+
+    .promo-toggle {
+        font-size: 0.85rem;
+        padding: 12px 14px;
+    }
+
+    .modal-box {
+        padding: 28px 20px;
+    }
+
+    .modal-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.6rem;
+    }
+
+    .modal-title {
+        font-size: 1.2rem;
+    }
+
+    .modal-desc {
+        font-size: 0.88rem;
+    }
+
+    .modal-actions {
+        flex-direction: column;
+    }
+}
+
+/* Mobile Small (380px and below) */
+@media (max-width: 380px) {
+    .navbar-glass-inner {
+        gap: 12px;
+    }
+
+    .logo-link {
+        font-size: 1rem;
+    }
+
+    .product-title {
+        font-size: 1.3rem;
+    }
+
+    .payment-methods {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .selection-group select,
+    .form-group select {
+        padding: 12px 14px;
+        font-size: 0.9rem;
+    }
+
+    .toast {
+        padding: 12px 14px;
+    }
+
+    .toast-title {
+        font-size: 0.85rem;
+    }
+
+    .toast-msg {
+        font-size: 0.78rem;
+    }
+}
+
+/* Landscape Mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+    .checkout-main {
+        padding-top: 80px;
+    }
+
+    .modal-box {
+        padding: 20px;
+    }
+}
+
+/* Reduce motion preference */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Dark mode support (optional - can be enabled later) */
+@media (prefers-color-scheme: dark) {
+    /* Keep light mode for now, but ready for dark mode */
+}

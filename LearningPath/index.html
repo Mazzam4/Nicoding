@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Path - NicodinG</title>
+    <meta name="description" content="Pilih learning path terbaik untuk karir teknologimu bersama NicodinG">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="queries.css">
+</head>
+
+<body>
+    <nav class="navbar-glass" id="navbarGlass">
+        <div class="navbar-glass-inner">
+            <div class="navbar-glass-logo">
+                <a href="../index.html" class="logo-link">NicodinG</a>
+            </div>
+            <div class="navbar-glass-links" id="navLinks">
+                <a href="#hero" class="glass-link active">Overview</a>
+                <a href="#learning-paths" class="glass-link">Learning Path</a>
+                <a href="#why-section" class="glass-link">Keunggulan</a>
+                <a href="#faq-section" class="glass-link">FAQ</a>
+            </div>
+            <div class="navbar-glass-cta">
+                <a href="../LoginPagedansignup/index.html?mode=signup" class="btn-daftar-nav">Daftar Sekarang</a>
+            </div>
+            <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#hero" class="mobile-link">Overview</a>
+        <a href="#learning-paths" class="mobile-link">Learning Path</a>
+        <a href="#why-section" class="mobile-link">Keunggulan</a>
+        <a href="#faq-section" class="mobile-link">FAQ</a>
+        <a href="../LoginPagedansignup/index.html?mode=signup" class="btn-daftar-mobile">Daftar Sekarang</a>
+    </div>
+
+    <section class="hero" id="hero">
+        <div class="hero-inner">
+            <p class="hero-eyebrow">Learning Path</p>
+            <h1 class="hero-title">Bangun Karirmu di Dunia Teknologi</h1>
+            <p class="hero-subtitle">Kurikulum terstruktur dari dasar hingga expert. Pilih jalur belajarmu dan kuasai
+                skill yang dibutuhkan industri.</p>
+            <div class="hero-stats">
+                <div class="stat-item"><span class="stat-number">8</span><span class="stat-label">Learning Path</span>
+                </div>
+                <div class="stat-item"><span class="stat-number">50+</span><span class="stat-label">Kelas</span></div>
+                <div class="stat-item"><span class="stat-number">1.2M+</span><span class="stat-label">Siswa</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="learning-paths" id="learning-paths">
+        <div class="lp-inner">
+            <div class="lp-header">
+                <p class="section-eyebrow">Pilih Jalurmu</p>
+                <h2 class="section-title">Learning Path</h2>
+            </div>
+            <div class="lp-tabs-scroll">
+                <div class="lp-tabs" id="lpTabs">
+                    <button class="lp-tab active" data-category="ai">AI Engineer</button>
+                    <button class="lp-tab" data-category="frontend">Front-End Web Developer</button>
+                    <button class="lp-tab" data-category="react">React Developer</button>
+                    <button class="lp-tab" data-category="backend-py">Back-End Developer Python</button>
+                    <button class="lp-tab" data-category="backend-js">JS Back-End Developer</button>
+                    <button class="lp-tab" data-category="data">Data Science</button>
+                    <button class="lp-tab" data-category="mobile">Mobile Developer</button>
+                    <button class="lp-tab" data-category="more">Infrastructure dan Cloud</button>
+                </div>
+            </div>
+            <div class="lp-path-info" id="lpPathInfo">
+                <div class="path-info-card">
+                    <div class="path-icon" id="pathIcon"><i class="fa-solid fa-robot"></i></div>
+                    <div class="path-detail">
+                        <h3 class="path-name" id="pathName">AI Engineer</h3>
+                        <p class="path-desc" id="pathDesc">Kuasai Artificial Intelligence, Machine Learning, dan Deep
+                            Learning dari dasar hingga mahir.</p>
+                    </div>
+                    <div class="path-meta-info">
+                        <span class="path-badge" id="pathCount">5 Kelas</span>
+                        <span class="path-badge" id="pathHours">278 Jam</span>
+                    </div>
+                </div>
+            </div>
+            <div class="lp-cards" id="lpCards"></div>
+        </div>
+    </section>
+
+    <section class="why-section" id="why-section">
+        <div class="why-inner">
+            <p class="section-eyebrow">Mengapa NicodinG</p>
+            <h2 class="section-title">Keunggulan Belajar di NicodinG</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon"><i class="fa-solid fa-route"></i></div>
+                    <h3>Kurikulum Terstruktur</h3>
+                    <p>Belajar step-by-step dari dasar hingga expert dengan kurikulum yang dirancang oleh praktisi
+                        industri.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Hands-on Project</h3>
+                    <p>Bangun portofolio nyata melalui project-based learning yang relevan dengan kebutuhan industri.
+                    </p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <h3>Sertifikat Kompetensi</h3>
+                    <p>Dapatkan sertifikat yang diakui industri setelah menyelesaikan setiap learning path.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>Komunitas Aktif</h3>
+                    <p>Bergabung dengan ribuan developer Indonesia dan dapatkan dukungan mentor berpengalaman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section" id="faq-section">
+        <div class="faq-inner">
+            <p class="section-eyebrow">FAQ</p>
+            <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question"><span>Apakah saya perlu pengalaman coding sebelumnya?</span><i
+                            class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Tidak! Setiap learning path dimulai dari level pemula. Kamu bisa belajar dari nol tanpa
+                            pengalaman sebelumnya.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><span>Berapa lama waktu yang dibutuhkan untuk menyelesaikan satu
+                            learning path?</span><i class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Rata-rata 3-6 bulan tergantung kecepatan belajar masing-masing. Kamu bisa belajar dengan pace
+                            sendiri.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><span>Apakah ada mentoring atau dukungan?</span><i
+                            class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Ya! Setiap kelas memiliki forum diskusi aktif dan kamu bisa mendapatkan bantuan dari mentor
+                            berpengalaman.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><span>Apakah sertifikatnya diakui industri?</span><i
+                            class="fa-solid fa-plus"></i></button>
+                    <div class="faq-answer">
+                        <p>Sertifikat NicodinG diakui oleh 100+ hiring partner kami termasuk perusahaan teknologi
+                            terkemuka di Indonesia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <p>&copy; 2026 NicodinG. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

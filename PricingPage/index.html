@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - NicodinG</title>
+    <meta name="description"
+        content="Nicoding Pricing - Paket belajar terjangkau untuk Web Front End, Backend, Mobile, dan AI Engineer. Pilih langganan yang sesuai kebutuhanmu.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="queries.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- STICKY GLASS NAVBAR -->
+    <nav class="navbar-glass" id="navbarGlass">
+        <div class="navbar-glass-inner">
+            <div class="navbar-glass-logo">
+                <a href="../index.html" class="logo-link">NicodinG</a>
+            </div>
+            <div class="navbar-glass-links">
+                <a href="#paket-curriculum" class="glass-link">Paket Curriculum</a>
+                <a href="#langganan" class="glass-link">Langganan</a>
+                <a href="#perbandingan" class="glass-link">Perbandingan</a>
+                <a href="#testimoni-preview" class="glass-link">Testimoni</a>
+            </div>
+            <div class="navbar-glass-cta">
+                <a href="../LoginPagedansignup/index.html?mode=signup" class="btn-daftar-nav">Mulai Belajar</a>
+            </div>
+            <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+        <div class="mobile-menu-links">
+            <a href="#paket-curriculum">Paket Curriculum</a>
+            <a href="#langganan">Langganan</a>
+            <a href="#perbandingan">Perbandingan</a>
+            <a href="#testimoni-preview">Testimoni</a>
+        </div>
+        <div class="mobile-menu-cta">
+            <a href="../LoginPagedansignup/index.html?mode=signup" class="btn-daftar-mobile">Mulai Belajar</a>
+        </div>
+    </div>
+
+    <!-- ============================================= -->
+    <!-- HERO -->
+    <!-- ============================================= -->
+    <section class="pr-hero">
+        <div class="pr-hero-bg">
+            <img src="../assets/heroimage.png" alt="Hero Background" class="pr-hero-bg-img">
+            <div class="pr-hero-gradient"></div>
+        </div>
+        <div class="pr-hero-content">
+            <p class="pr-hero-eyebrow">Pricing</p>
+            <h1 class="pr-hero-title">Investasi untuk<br>masa depanmu.</h1>
+            <p class="pr-hero-subtitle">Pilih paket yang sesuai dengan tujuan karirmu. Semua paket dilengkapi
+                sertifikat, mentoring, dan akses seumur hidup ke materi.</p>
+        </div>
+    </section>
+
+    <!-- =============================================
+        PRICING SECTION - REDESIGNED
+    ============================================= -->
+
+    <!-- Packages Grid -->
+    <section class="pkg-section" id="paket-curriculum">
+        <div class="pkg-container">
+
+            <div class="pkg-header">
+                <p class="pkg-eyebrow">Paket Curriculum</p>
+                <h2 class="pkg-title">Pilih spesialisasi,<br>mulai perjalananmu.</h2>
+                <p class="pkg-subtitle">Kuasai keahlian yang paling dicari industri bersama mentor berpengalaman.</p>
+            </div>
+
+            <div class="pkg-billing-toggle">
+                <button class="pkg-toggle-btn active" id="btnMonthly">Bulanan</button>
+                <div class="pkg-toggle-track" id="toggleTrack">
+                    <div class="pkg-toggle-thumb"></div>
+                </div>
+                <button class="pkg-toggle-btn" id="btnYearly">
+                    Tahunan
+                    <span class="pkg-save-badge">Hemat 40%</span>
+                </button>
+            </div>
+
+
+            <!-- Scroll Wrapper -->
+            <div class="pkg-scroll-wrapper">
+                <div class="pkg-grid">
+
+                    <!-- ══════════════════════════════
+                CARD 1 — Artificial Intelligence
+            ══════════════════════════════ -->
+                    <div class="pkg-card" id="paket-ai">
+                        <div class="pkg-card-image">
+                            <!-- Ganti src dengan gambar kamu -->
+                            <img src="../assets/kisahinspirasi/abid.png" alt="Artificial Intelligence" loading="lazy">
+                            <div class="pkg-image-fade"></div>
+                            <span class="pkg-category-tag">Artificial Intelligence</span>
+                        </div>
+
+                        <div class="pkg-card-body">
+                            <div class="pkg-price-row">
+                                <div>
+                                    <div class="pkg-price">
+                                        <span class="pkg-currency">Rp</span>
+                                        <span class="pkg-amount" data-monthly="599.000"
+                                            data-yearly="2.679.999">599.000</span>
+                                        <span class="pkg-period">/bln</span>
+                                    </div>
+                                    <p class="pkg-price-note" data-monthly-note="Tagihan bulanan"
+                                        data-yearly-note="Hemat Rp 3.900.000/tahun">Tagihan bulanan</p>
+                                </div>
+                                <a href="../buyPage/index.html?type=curriculum&plan=ai" class="pkg-cta-btn">Mulai</a>
+                            </div>
+
+                            <div class="pkg-divider"></div>
+
+                            <p class="pkg-includes-label">Termasuk learning path:</p>
+                            <ul class="pkg-paths">
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#a78bfa"></span>
+                                    AI Engineer
+                                </li>
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#818cf8"></span>
+                                    Gen AI Engineer
+                                </li>
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#6366f1"></span>
+                                    MLOps Engineer
+                                </li>
+                            </ul>
+
+                            <div class="pkg-perks">
+                                <span class="pkg-perk">150+ Modul</span>
+                                <span class="pkg-perk">7 Proyek</span>
+                                <span class="pkg-perk">Sertifikat</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ══════════════════════════════
+                CARD 2 — Data Science
+            ══════════════════════════════ -->
+                    <div class="pkg-card" id="paket-data">
+                        <div class="pkg-card-image">
+                            <img src="../assets/kisahinspirasi/bagus.png" alt="Data Science" loading="lazy">
+                            <div class="pkg-image-fade"></div>
+                            <span class="pkg-category-tag">Data Science</span>
+                        </div>
+
+                        <div class="pkg-card-body">
+                            <div class="pkg-price-row">
+                                <div>
+                                    <div class="pkg-price">
+                                        <span class="pkg-currency">Rp</span>
+                                        <span class="pkg-amount" data-monthly="399.000"
+                                            data-yearly="2.509.000">399.000</span>
+                                        <span class="pkg-period">/bln</span>
+                                    </div>
+                                    <p class="pkg-price-note" data-monthly-note="Tagihan bulanan"
+                                        data-yearly-note="Hemat Rp 1.500.000/tahun">Tagihan bulanan</p>
+                                </div>
+                                <a href="../buyPage/index.html?type=curriculum&plan=data" class="pkg-cta-btn">Mulai</a>
+                            </div>
+
+                            <div class="pkg-divider"></div>
+
+                            <p class="pkg-includes-label">Termasuk learning path:</p>
+                            <ul class="pkg-paths">
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#34d399"></span>
+                                    Data Scientist
+                                </li>
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#10b981"></span>
+                                    Data Analyst
+                                </li>
+                            </ul>
+
+                            <div class="pkg-perks">
+                                <span class="pkg-perk">120+ Modul</span>
+                                <span class="pkg-perk">6 Proyek</span>
+                                <span class="pkg-perk">Sertifikat</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ══════════════════════════════
+                CARD 3 — Front-End (FEATURED)
+            ══════════════════════════════ -->
+                    <div class="pkg-card pkg-card--featured" id="paket-frontend">
+                        <div class="pkg-featured-badge">Most Popular</div>
+                        <div class="pkg-card-image">
+                            <img src="../assets/kisahinspirasi/erick.png" alt="Front-End Development" loading="lazy">
+                            <div class="pkg-image-fade"></div>
+                            <span class="pkg-category-tag">Front-End Development</span>
+                        </div>
+
+                        <div class="pkg-card-body">
+                            <div class="pkg-price-row">
+                                <div>
+                                    <div class="pkg-price">
+                                        <span class="pkg-currency">Rp</span>
+                                        <span class="pkg-amount" data-monthly="699.000"
+                                            data-yearly="2.799.999">699.000</span>
+                                        <span class="pkg-period">/bln</span>
+                                    </div>
+                                    <p class="pkg-price-note" data-monthly-note="Tagihan bulanan"
+                                        data-yearly-note="Hemat Rp 2.500.000/tahun">Tagihan bulanan</p>
+                                </div>
+                                <a href="../buyPage/index.html?type=curriculum&plan=frontend"
+                                    class="pkg-cta-btn pkg-cta-btn--featured">Mulai</a>
+                            </div>
+
+                            <div class="pkg-divider"></div>
+
+                            <p class="pkg-includes-label">Termasuk learning path:</p>
+                            <ul class="pkg-paths">
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#38bdf8"></span>
+                                    Front-End Web Developer
+                                </li>
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#0ea5e9"></span>
+                                    React Developer
+                                </li>
+                            </ul>
+
+                            <div class="pkg-perks">
+                                <span class="pkg-perk">120+ Modul</span>
+                                <span class="pkg-perk">5 Proyek</span>
+                                <span class="pkg-perk">Sertifikat</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ══════════════════════════════
+                CARD 4 — Back-End Development
+            ══════════════════════════════ -->
+                    <div class="pkg-card" id="paket-backend">
+                        <div class="pkg-card-image">
+                            <img src="../assets/kisahinspirasi/halim.png" alt="Back-End Development" loading="lazy">
+                            <div class="pkg-image-fade"></div>
+                            <span class="pkg-category-tag">Back-End Development</span>
+                        </div>
+
+                        <div class="pkg-card-body">
+                            <div class="pkg-price-row">
+                                <div>
+                                    <div class="pkg-price">
+                                        <span class="pkg-currency">Rp</span>
+                                        <span class="pkg-amount" data-monthly="699.000"
+                                            data-yearly="2.999.000">699.000</span>
+                                        <span class="pkg-period">/bln</span>
+                                    </div>
+                                    <p class="pkg-price-note" data-monthly-note="Tagihan bulanan"
+                                        data-yearly-note="Hemat Rp 2.600.000/tahun">Tagihan bulanan</p>
+                                </div>
+                                <a href="../buyPage/index.html?type=curriculum&plan=backend"
+                                    class="pkg-cta-btn">Mulai</a>
+                            </div>
+
+                            <div class="pkg-divider"></div>
+
+                            <p class="pkg-includes-label">Termasuk learning path:</p>
+                            <ul class="pkg-paths">
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#fb923c"></span>
+                                    Back-End Developer Python
+                                </li>
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#f97316"></span>
+                                    Back-End Developer JavaScript
+                                </li>
+                            </ul>
+
+                            <div class="pkg-perks">
+                                <span class="pkg-perk">140+ Modul</span>
+                                <span class="pkg-perk">6 Proyek</span>
+                                <span class="pkg-perk">Sertifikat</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ══════════════════════════════
+                CARD 5 — Mobile Development
+            ══════════════════════════════ -->
+                    <div class="pkg-card" id="paket-mobile">
+                        <div class="pkg-card-image">
+                            <img src="../assets/kisahinspirasi/putra.png" alt="Mobile Development" loading="lazy">
+                            <div class="pkg-image-fade"></div>
+                            <span class="pkg-category-tag">Mobile Development</span>
+                        </div>
+
+                        <div class="pkg-card-body">
+                            <div class="pkg-price-row">
+                                <div>
+                                    <div class="pkg-price">
+                                        <span class="pkg-currency">Rp</span>
+                                        <span class="pkg-amount" data-monthly="599.000"
+                                            data-yearly="2.999.999">599.000</span>
+                                        <span class="pkg-period">/bln</span>
+                                    </div>
+                                    <p class="pkg-price-note" data-monthly-note="Tagihan bulanan"
+                                        data-yearly-note="Hemat Rp 3.600.000/tahun">Tagihan bulanan</p>
+                                </div>
+                                <a href="../buyPage/index.html?type=curriculum&plan=mobile"
+                                    class="pkg-cta-btn">Mulai</a>
+                            </div>
+
+                            <div class="pkg-divider"></div>
+
+                            <p class="pkg-includes-label">Termasuk learning path:</p>
+                            <ul class="pkg-paths">
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#f472b6"></span>
+                                    Android Developer
+                                </li>
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#ec4899"></span>
+                                    iOS Developer
+                                </li>
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#db2777"></span>
+                                    Multi-Platform App Developer
+                                </li>
+                            </ul>
+
+                            <div class="pkg-perks">
+                                <span class="pkg-perk">110+ Modul</span>
+                                <span class="pkg-perk">5 Proyek</span>
+                                <span class="pkg-perk">Sertifikat</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ══════════════════════════════
+                CARD 6 — Infrastructure & Cloud
+            ══════════════════════════════ -->
+                    <div class="pkg-card" id="paket-cloud">
+                        <div class="pkg-card-image">
+                            <img src="../assets/beasiswa/aws.png" alt="Infrastructure & Cloud" loading="lazy">
+                            <div class="pkg-image-fade"></div>
+                            <span class="pkg-category-tag">Infrastructure & Cloud</span>
+                        </div>
+
+                        <div class="pkg-card-body">
+                            <div class="pkg-price-row">
+                                <div>
+                                    <div class="pkg-price">
+                                        <span class="pkg-currency">Rp</span>
+                                        <span class="pkg-amount" data-monthly="399.000"
+                                            data-yearly="2.299.999">399.000</span>
+                                        <span class="pkg-period">/bln</span>
+                                    </div>
+                                    <p class="pkg-price-note" data-monthly-note="Tagihan bulanan"
+                                        data-yearly-note="Hemat Rp 2.600.000/tahun">Tagihan bulanan</p>
+                                </div>
+                                <a href="../buyPage/index.html?type=curriculum&plan=cloud" class="pkg-cta-btn">Mulai</a>
+                            </div>
+
+                            <div class="pkg-divider"></div>
+
+                            <p class="pkg-includes-label">Termasuk learning path:</p>
+                            <ul class="pkg-paths">
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#facc15"></span>
+                                    DevOps Engineer
+                                </li>
+                                <li>
+                                    <span class="pkg-path-dot" style="background:#eab308"></span>
+                                    Google Cloud Professional
+                                </li>
+                            </ul>
+
+                            <div class="pkg-perks">
+                                <span class="pkg-perk">130+ Modul</span>
+                                <span class="pkg-perk">6 Proyek</span>
+                                <span class="pkg-perk">Sertifikat</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!-- /pkg-grid -->
+            </div><!-- /pkg-scroll-wrapper -->
+
+        </div><!-- /pkg-container -->
+    </section>
+
+    <!-- ============================================= -->
+    <!-- LANGGANAN — REDESIGNED                        -->
+    <!-- ============================================= -->
+    <section class="subs-section" id="langganan">
+        <div class="subs-wrap">
+
+            <!-- Header -->
+            <div class="subs-header">
+                <p class="subs-eyebrow">Langganan</p>
+                <h2 class="subs-title">Belajar fleksibel<br>sesuai kebutuhanmu.</h2>
+                <p class="subs-subtitle">Tidak ingin ikut bootcamp penuh? Pilih langganan yang lebih
+                    fleksibel untuk belajar di kecepatan sendiri.</p>
+            </div>
+
+            <!-- Billing Toggle -->
+            <div class="subs-billing-toggle">
+                <button class="subs-toggle-btn active" id="subsBtnMonthly">Bulanan</button>
+
+                <div class="subs-toggle-track" id="subsToggleTrack">
+                    <div class="subs-toggle-thumb"></div>
+                </div>
+
+                <button class="subs-toggle-btn" id="subsBtnYearly">
+                    Tahunan
+                    <span class="subs-save-badge">Hemat 20%</span>
+                </button>
+            </div>
+
+            <!-- Cards -->
+            <div class="subs-grid">
+
+                <!-- ── Card 1: Learning Path ── -->
+                <div class="subs-card" id="langganan-learning-path">
+                    <div class="subs-card-inner">
+
+                        <div class="subs-card-top">
+                            <div class="subs-label-row">
+                                <span class="subs-plan-label">Starter</span>
+                            </div>
+                            <h3 class="subs-plan-name">Learning Path</h3>
+                            <p class="subs-plan-desc">Akses lengkap ke semua learning path dengan
+                                kurikulum terstruktur dari pemula hingga expert.</p>
+                        </div>
+
+                        <div class="subs-price-block">
+                            <div class="subs-price-main">
+                                <span class="subs-currency">Rp</span>
+                                <span class="subs-amount" data-monthly="249.000" data-yearly="1.199.000">149.000</span>
+                            </div>
+                            <div class="subs-price-meta">
+                                <span class="subs-period-label">per bulan</span>
+                                <span class="subs-yearly-note" id="note-path"><!-- diisi JS --></span>
+                            </div>
+                        </div>
+
+                        <a href="../buyPage/index.html?type=langganan&plan=starter" class="subs-btn">Mulai Langganan</a>
+
+                        <div class="subs-divider"></div>
+
+                        <ul class="subs-feat-list">
+                            <li>
+                                <span class="subs-feat-dot"></span>
+                                1 Learning Path
+                            </li>
+                            <li>
+                                <span class="subs-feat-dot"></span>
+                                Forum Diskusi
+                            </li>
+                            <li>
+                                <span class="subs-feat-dot"></span>
+                                Sertifikat per Course
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <!-- ── Card 2: Plus (Featured) ── -->
+                <div class="subs-card subs-card--featured" id="langganan-plus">
+                    <div class="subs-feat-ribbon">Best Value</div>
+                    <div class="subs-card-inner">
+
+                        <div class="subs-card-top">
+                            <div class="subs-label-row">
+                                <span class="subs-plan-label subs-plan-label--light">Recommended</span>
+                            </div>
+                            <h3 class="subs-plan-name">Plus</h3>
+                            <p class="subs-plan-desc">Semua keuntungan Learning Path ditambah
+                                code review, mentoring session, dan akses challenge eksklusif.</p>
+                        </div>
+
+                        <div class="subs-price-block">
+                            <div class="subs-price-main">
+                                <span class="subs-currency">Rp</span>
+                                <span class="subs-amount" data-monthly="749.000" data-yearly="3.799.000">349.000</span>
+                            </div>
+                            <div class="subs-price-meta">
+                                <span class="subs-period-label">per bulan</span>
+                                <span class="subs-yearly-note" id="note-plus"><!-- diisi JS --></span>
+                            </div>
+                        </div>
+
+                        <a href="../buyPage/index.html?type=langganan&plan=plus"
+                            class="subs-btn subs-btn--featured">Mulai Langganan</a>
+
+                        <div class="subs-divider subs-divider--light"></div>
+
+                        <ul class="subs-feat-list">
+                            <li>
+                                <span class="subs-feat-dot subs-feat-dot--light"></span>
+                                Semua fitur Learning Path
+                            </li>
+                            <li>
+                                <span class="subs-feat-dot subs-feat-dot--light"></span>
+                                2 Curriculum/ 4 learning Path pilihan
+                            </li>
+                            <li>
+                                <span class="subs-feat-dot subs-feat-dot--light"></span>
+                                Code Review Expert
+                            </li>
+                            <li>
+                                <span class="subs-feat-dot subs-feat-dot--light"></span>
+                                Monthly Mentoring
+                            </li>
+                            <li>
+                                <span class="subs-feat-dot subs-feat-dot--light"></span>
+                                Challenge Eksklusif
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <!-- ── Card 3: Single Course ── -->
+                <div class="subs-card" id="langganan-single">
+                    <div class="subs-card-inner">
+
+                        <div class="subs-card-top">
+                            <div class="subs-label-row">
+                                <span class="subs-plan-label">Bayar Sekali</span>
+                            </div>
+                            <h3 class="subs-plan-name">Single Course</h3>
+                            <p class="subs-plan-desc">Beli akses ke satu course spesifik yang kamu
+                                butuhkan. Bayar sekali, akses sebulan.</p>
+                        </div>
+
+                        <!-- Single Course: harga tetap, toggle tidak berlaku -->
+                        <div class="subs-price-block">
+                            <div class="subs-price-main">
+                                <span class="subs-currency">Rp</span>
+                                <span class="subs-amount subs-amount--static">129.000</span>
+                            </div>
+                            <div class="subs-price-meta">
+                                <span class="subs-period-label">per bulan</span>
+                                <span class="subs-yearly-note subs-yearly-note--static">
+                                    Akses sebulan
+                                </span>
+                            </div>
+                        </div>
+
+                        <a href="../buyPage/index.html?type=langganan&plan=single" class="subs-btn">Beli Course</a>
+
+                        <div class="subs-divider"></div>
+
+                        <ul class="subs-feat-list">
+                            <li>
+                                <span class="subs-feat-dot"></span>
+                                1 Course Pilihan
+                            </li>
+                            <li>
+                                <span class="subs-feat-dot"></span>
+                                Akses sebulan
+                            </li>
+                            <li>
+                                <span class="subs-feat-dot"></span>
+                                Sertifikat
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div><!-- /subs-grid -->
+        </div><!-- /subs-wrap -->
+    </section>
+
+    <!-- ============================================= -->
+    <!-- PERBANDINGAN -->
+    <!-- ============================================= -->
+    <section class="pr-compare" id="perbandingan">
+        <div class="container">
+            <div class="pr-section-header center">
+                <p class="pr-eyebrow">Perbandingan</p>
+                <h2 class="pr-section-title">Bandingkan paket<br>yang cocok untukmu.</h2>
+            </div>
+            <div class="compare-table-wrapper">
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th>Fitur</th>
+                            <th>Single Course</th>
+                            <th>Learning Path</th>
+                            <th class="highlight-col">Plus</th>
+                            <th>Bootcamp</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Akses Materi</td>
+                            <td>1 Course</td>
+                            <td>1 curriculum</td>
+                            <td class="highlight-col">Semua Path</td>
+                            <td>Spesialisasi</td>
+                        </tr>
+                        <tr>
+                            <td>Code Review</td>
+                            <td><i class="fa-solid fa-xmark dim"></i></td>
+                            <td><i class="fa-solid fa-check accent"></i></td>
+                            <td class="highlight-col"><i class="fa-solid fa-check accent"></i></td>
+                            <td><i class="fa-solid fa-check accent"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Mentoring</td>
+                            <td><i class="fa-solid fa-xmark dim"></i></td>
+                            <td>Mingguan</td>
+                            <td class="highlight-col">Mingguan</td>
+                            <td>3 hari 1 minggu</td>
+                        </tr>
+                        <tr>
+                            <td>Sertifikat</td>
+                            <td><i class="fa-solid fa-check accent"></i></td>
+                            <td><i class="fa-solid fa-check accent"></i></td>
+                            <td class="highlight-col"><i class="fa-solid fa-check accent"></i></td>
+                            <td><i class="fa-solid fa-check accent"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Proyek Real-World</td>
+                            <td><i class="fa-solid fa-xmark dim"></i></td>
+                            <td><i class="fa-solid fa-xmark dim"></i></td>
+                            <td class="highlight-col">3-4 proyek</td>
+                            <td>5-6 Proyek</td>
+                        </tr>
+                        <tr>
+                            <td>Job Connector</td>
+                            <td><i class="fa-solid fa-xmark dim"></i></td>
+                            <td><i class="fa-solid fa-xmark dim"></i></td>
+                            <td class="highlight-col"><i class="fa-solid fa-xmark dim"></i></td>
+                            <td><i class="fa-solid fa-check accent"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- TESTIMONI PREVIEW CLASS -->
+    <!-- ============================================= -->
+    <section class="pr-testimoni" id="testimoni-preview">
+        <div class="container">
+            <div class="pr-section-header center">
+                <p class="pr-eyebrow">Testimoni Preview Class</p>
+                <h2 class="pr-section-title">Mereka sudah merasakan<br>kualitas Nicoding.</h2>
+            </div>
+            <div class="preview-testimoni-grid">
+                <div class="preview-card">
+                    <div class="preview-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></div>
+                    <p>"Preview class-nya saja sudah sangat berkualitas. Materi langsung ke inti dan mentor sangat
+                        responsif. Langsung daftar bootcamp!"</p>
+                    <div class="preview-author">
+                        <div class="p-avatar">DK</div>
+                        <div><strong>Dimas Kurniawan</strong><span>Peserta Preview Class Frontend</span></div>
+                    </div>
+                </div>
+                <div class="preview-card">
+                    <div class="preview-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></div>
+                    <p>"Saya sudah coba banyak platform lain, tapi Nicoding punya pendekatan yang paling terstruktur.
+                        Code review-nya bener-bener detail."</p>
+                    <div class="preview-author">
+                        <div class="p-avatar">NR</div>
+                        <div><strong>Nadia Rahmawati</strong><span>Peserta Preview Class Backend</span></div>
+                    </div>
+                </div>
+                <div class="preview-card">
+                    <div class="preview-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></div>
+                    <p>"Preview class AI-nya mind-blowing! Langsung bisa bikin model sederhana. Mentornya sabar dan
+                        jelas banget penjelasannya."</p>
+                    <div class="preview-author">
+                        <div class="p-avatar">BF</div>
+                        <div><strong>Budi Firmansyah</strong><span>Peserta Preview Class AI</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- CTA -->
+    <!-- ============================================= -->
+    <section class="pr-cta">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Mulai belajar hari ini.</h2>
+                <p>Tidak ada waktu yang lebih baik dari sekarang. Pilih paketmu dan mulai perjalanan menjadi developer
+                    profesional.</p>
+                <div class="cta-actions">
+                    <a href="#paket-curriculum" class="btn-primary-pr large">Lihat Semua Paket <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <a href="../Bootcamp/index.html" class="btn-secondary-pr large">Tentang Bootcamp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="pr-footer">
+        <div class="container">
+            <div class="footer-divider"></div>
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Information</h4>
+                    <div class="footer-info-item"><strong>Studio</strong><span>Paramount Pictures</span></div>
+                    <div class="footer-info-item"><strong>Jalan</strong><span>Jl. Batik Kumeli No. 50, Sukaluyu</span>
+                    </div>
+                    <div class="footer-info-item"><strong>Kota</strong><span>Kota Bandung Jawa Barat</span></div>
+                    <p class="footer-copyright">© 2026 Dicoding | Nicoding adalah merek milik PT Presentologics.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Company</h4>
+                    <div class="footer-link-item"><strong>Information</strong><a href="#">Tentang Kami</a></div>
+                    <div class="footer-link-item"><strong>Bantuan</strong><a href="#">Hubungi Kami</a></div>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Product</h4>
+                    <div class="footer-link-item"><strong>Bootcamp</strong><a href="../Bootcamp/index.html">Lihat
+                            Program</a></div>
+                    <div class="footer-link-item"><strong>Learning Path</strong><a
+                            href="../index.html#learning-path">Lihat Semua</a></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

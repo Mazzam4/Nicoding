@@ -1,0 +1,112 @@
+/* queries.css - Curriculum Page Responsive Styles */
+
+/* ============================================= 
+   LARGE DESKTOP (1200px and below)
+============================================= */
+@media (max-width: 1200px) {
+    .curr-inner {
+        padding: 0 20px;
+    }
+}
+
+/* ============================================= 
+   TABLET & SMALL DESKTOP (992px and below)
+============================================= */
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+    }
+
+    .hero-stats {
+        gap: 30px;
+    }
+
+    .categoryGrouping {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .category-list {
+        margin-top: 8px;
+    }
+}
+
+/* ============================================= 
+   TABLET (768px and below)
+============================================= */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .navbar-glass-links,
+    .navbar-glass-cta {
+        display: none;
+    }
+
+    .hamburger-btn {
+        display: flex;
+    }
+
+    .navbar-glass-inner {
+        padding: 0 20px;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 120px 20px 60px;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    /* Curriculum Sections */
+    .curriculum-paths,
+    .features-section,
+    .faq-section {
+        padding: 60px 20px;
+    }
+
+    .section-title {
+        font-size: clamp(1.8rem, 4vw, 2.5rem);
+    }
+
+    /* Path Cards */
+    .path-category {
+        padding: 24px;
+    }
+
+    .detail-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-start-learning {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* ============================================= 
+   MOBILE (576px and below)
+============================================= */
+@media (max-width: 576px) {
+    .hero-stats {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .path-item {
+        font-size: 0.8rem;
+    }
+
+    .category-header h4 {
+        font-size: 1.25rem;
+    }
+
+    .feature-card {
+        padding: 24px;
+    }
+}

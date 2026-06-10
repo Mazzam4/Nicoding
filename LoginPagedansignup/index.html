@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk / Daftar - NicodinG</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="queries.css">
+</head>
+
+<body>
+
+    <!-- Background Layer -->
+    <div class="bg-mesh"></div>
+
+    <div class="auth-container">
+
+        <!-- Left: Branding Panel -->
+        <div class="auth-brand-panel">
+            <div class="brand-inner">
+                <a href="../index.html" class="logo">
+                    <span class="logo-icon">N</span>
+                    NicodinG
+                </a>
+                <div class="brand-content">
+                    <h1 class="brand-headline">Kode lebih cerdas.<br>Belajar lebih cepat.</h1>
+                    <p class="brand-sub">Platform belajar coding terbaik untuk developer Indonesia, dari dasar hingga
+                        mahir.</p>
+                    <div class="brand-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">100k+/span>
+                                <span class="stat-label">Developer Aktif</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-num">2000+</span>
+                            <span class="stat-label">Modul Belajar</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-num">98%</span>
+                            <span class="stat-label">Kepuasan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Form Panel -->
+        <div class="auth-form-panel">
+            <div class="form-panel-inner">
+
+                <!-- Tab Switcher -->
+                <div class="tab-switcher">
+                    <button class="tab-btn active" id="tabLogin">Masuk</button>
+                    <button class="tab-btn" id="tabSignup">Daftar</button>
+                    <div class="tab-indicator"></div>
+                </div>
+
+                <!-- Login Form -->
+                <div class="form-wrapper active" id="loginForm">
+                    <div class="form-title-group">
+                        <h2>Selamat datang<br>kembali</h2>
+                        <p>Masuk untuk melanjutkan perjalanan belajarmu.</p>
+                    </div>
+
+                    <form action="#" method="POST" class="auth-form" novalidate>
+                        <div class="input-group">
+                            <label for="login-email">Email</label>
+                            <div class="input-wrap">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <rect x="2" y="4" width="20" height="16" rx="3" />
+                                    <path d="M2 7l10 7 10-7" />
+                                </svg>
+                                <input type="email" id="login-email" placeholder="contoh@email.com" required
+                                    autocomplete="email">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <div class="label-row">
+                                <label for="login-password">Kata Sandi</label>
+                                <a href="#" class="forgot-link">Lupa kata sandi?</a>
+                            </div>
+                            <div class="input-wrap">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                                    <path d="M7 11V7a5 5 0 0110 0v4" />
+                                </svg>
+                                <input type="password" id="login-password" placeholder="••••••••" required
+                                    autocomplete="current-password">
+                                <button type="button" class="toggle-pw" aria-label="Tampilkan kata sandi">
+                                    <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.8">
+                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-primary">
+                            <span>Masuk</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </form>
+
+                    <div class="divider"><span>atau lanjutkan dengan</span></div>
+
+                    <div class="social-grid">
+                        <button class="btn-social">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"
+                                alt="Google" width="18" height="18">
+                            <span>Google</span>
+                        </button>
+                        <button class="btn-social">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                <path
+                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                            </svg>
+                            <span>GitHub</span>
+                        </button>
+                    </div>
+
+                    <p class="form-footer">Belum punya akun? <a href="#" id="toSignup">Daftar gratis</a></p>
+                </div>
+
+                <!-- Signup Form -->
+                <div class="form-wrapper" id="signupForm">
+                    <div class="form-title-group">
+                        <h2>Mulai perjalanan<br>belajarmu</h2>
+                        <p>Bergabung dengan ribuan developer di NicodinG.</p>
+                    </div>
+
+                    <form action="#" method="POST" class="auth-form" novalidate>
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label for="signup-fname">Nama Depan</label>
+                                <div class="input-wrap">
+                                    <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.8">
+                                        <circle cx="12" cy="8" r="4" />
+                                        <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                                    </svg>
+                                    <input type="text" id="signup-fname" placeholder="John" required
+                                        autocomplete="given-name">
+                                </div>
+                            </div>
+                            <div class="input-group">
+                                <label for="signup-lname">Nama Belakang</label>
+                                <div class="input-wrap">
+                                    <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.8">
+                                        <circle cx="12" cy="8" r="4" />
+                                        <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                                    </svg>
+                                    <input type="text" id="signup-lname" placeholder="Doe" required
+                                        autocomplete="family-name">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="signup-email">Email</label>
+                            <div class="input-wrap">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <rect x="2" y="4" width="20" height="16" rx="3" />
+                                    <path d="M2 7l10 7 10-7" />
+                                </svg>
+                                <input type="email" id="signup-email" placeholder="contoh@email.com" required
+                                    autocomplete="email">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="signup-password">Kata Sandi</label>
+                            <div class="input-wrap">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                                    <path d="M7 11V7a5 5 0 0110 0v4" />
+                                </svg>
+                                <input type="password" id="signup-password" placeholder="Min. 8 karakter" required
+                                    autocomplete="new-password">
+                                <button type="button" class="toggle-pw" aria-label="Tampilkan kata sandi">
+                                    <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.8">
+                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="pw-strength">
+                                <div class="pw-bar"></div>
+                                <div class="pw-bar"></div>
+                                <div class="pw-bar"></div>
+                                <div class="pw-bar"></div>
+                            </div>
+                        </div>
+
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="agree-terms" required>
+                                <span class="checkmark"></span>
+                                <span>Saya setuju dengan <a href="#">Syarat & Ketentuan</a> dan <a href="#">Kebijakan
+                                        Privasi</a></span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-primary">
+                            <span>Buat Akun Gratis</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </form>
+
+                    <div class="divider"><span>atau daftar dengan</span></div>
+
+                    <div class="social-grid">
+                        <button class="btn-social">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"
+                                alt="Google" width="18" height="18">
+                            <span>Google</span>
+                        </button>
+                        <button class="btn-social">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                                <path
+                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                            </svg>
+                            <span>GitHub</span>
+                        </button>
+                    </div>
+
+                    <p class="form-footer">Sudah punya akun? <a href="#" id="toLogin">Masuk sekarang</a></p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

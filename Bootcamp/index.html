@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootcamp - NicodinG</title>
+    <meta name="description"
+        content="Nicoding Bootcamp - Program intensif untuk menjadi developer profesional dengan portofolio real-world dan koneksi kerja langsung ke industri.">
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="queries.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- ============================================= -->
+    <!-- STICKY GLASS NAVBAR -->
+    <!-- ============================================= -->
+    <nav class="navbar-glass" id="navbarGlass">
+        <div class="navbar-glass-inner">
+            <div class="navbar-glass-logo">
+                <a href="../index.html" class="logo-link">NicodinG</a>
+            </div>
+            <div class="navbar-glass-links">
+                <a href="#nicoding-bootcamp" class="glass-link">Bootcamp</a>
+                <a href="#portofolio" class="glass-link">Portofolio</a>
+                <a href="#hiring-partner" class="glass-link">Hiring Partner</a>
+                <a href="#job-connector" class="glass-link">Job Connector</a>
+            </div>
+            <div class="navbar-glass-cta">
+                <a href="../LoginPagedansignup/index.html?mode=signup" class="btn-daftar-nav">Daftar Sekarang</a>
+            </div>
+            <!-- Hamburger Mobile -->
+            <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+        <div class="mobile-menu-links">
+            <a href="#nicoding-bootcamp">Bootcamp</a>
+            <a href="#portofolio">Portofolio</a>
+            <a href="#hiring-partner">Hiring Partner</a>
+            <a href="#job-connector">Job Connector</a>
+        </div>
+        <div class="mobile-menu-cta">
+            <a href="../LoginPagedansignup/index.html?mode=signup" class="btn-daftar-mobile">Daftar Sekarang</a>
+        </div>
+    </div>
+
+    <!-- ============================================= -->
+    <!-- HERO SECTION -->
+    <!-- ============================================= -->
+    <section class="bc-hero" id="nicoding-bootcamp">
+        <div class="bc-hero-bg">
+            <img src="../assets/heroimage.png" alt="Hero Background" class="bc-hero-bg-img">
+            <div class="bc-hero-gradient"></div>
+        </div>
+        <div class="bc-hero-content">
+            <div class="bc-hero-eyebrow">
+                <span class="eyebrow-dot"></span>
+                <span>Pendaftaran Batch 2026 Dibuka</span>
+            </div>
+            <h1 class="bc-hero-title">Nicoding<br>Bootcamp</h1>
+            <p class="bc-hero-subtitle">Program intensif 6 bulan untuk menjadi developer profesional. Belajar langsung
+                dari praktisi industri dengan kurikulum standar global.</p>
+            <div class="bc-hero-actions">
+                <a href="#pricing-overview" class="btn-primary-bc">Lihat Program <i
+                        class="fa-solid fa-arrow-right"></i></a>
+                <a href="#portofolio" class="btn-secondary-bc">Pelajari Lebih Lanjut</a>
+            </div>
+            <div class="bc-hero-stats-panel">
+                <div class="bc-hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5000">1M+</span>
+                        <span class="stat-label">Alumni</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">94%</span>
+                        <span class="stat-label">Tingkat Kelulusan</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">87%</span>
+                        <span class="stat-label">Dapat Kerja &lt;3 Bulan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- PROGRAM OVERVIEW -->
+    <!-- ============================================= -->
+    <section class="bc-overview" id="pricing-overview">
+        <div class="container">
+            <div class="bc-section-header">
+                <p class="bc-eyebrow-text">Program Bootcamp</p>
+                <h2 class="bc-section-title">Pilih jalur kariermu.<br>Kami yang siapkan semuanya.</h2>
+                <p class="bc-section-desc">Empat program spesialisasi dengan kurikulum yang dirancang bersama praktisi
+                    industri. Setiap program dilengkapi dengan mentoring, code review, dan sertifikasi.</p>
+            </div>
+            <div class="program-grid">
+                <div class="program-card" data-aos="fade-up">
+                    <div class="program-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3 class="program-name">Web Front-End</h3>
+                    <p class="program-desc">Kuasai HTML, CSS, JavaScript, React, dan tools modern untuk membangun
+                        antarmuka web yang memukau.</p>
+                    <div class="program-meta-row">
+                        <span><i class="fa-regular fa-clock"></i> 6 Bulan</span>
+                        <span><i class="fa-solid fa-book-open"></i> 120+ Modul</span>
+                    </div>
+                    <ul class="program-highlights">
+                        <li>React & Next.js</li>
+                        <li>UI/UX Principles</li>
+                        <li>TypeScript</li>
+                    </ul>
+                    <a href="../buyPage/index.html?type=bootcamp&plan=frontend" class="btn-program">Daftar Sekarang <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="program-card featured" data-aos="fade-up">
+                    <div class="featured-badge">Populer</div>
+                    <div class="program-icon"><i class="fa-solid fa-server"></i></div>
+                    <h3 class="program-name">Backend Developer</h3>
+                    <p class="program-desc">Bangun server, API, dan database yang handal. Pelajari arsitektur backend
+                        modern dan cloud deployment.</p>
+                    <div class="program-meta-row">
+                        <span><i class="fa-regular fa-clock"></i> 6 Bulan</span>
+                        <span><i class="fa-solid fa-book-open"></i> 140+ Modul</span>
+                    </div>
+                    <ul class="program-highlights">
+                        <li>Node.js & Python</li>
+                        <li>Database Design</li>
+                        <li>Cloud & DevOps</li>
+                    </ul>
+                    <a href="../buyPage/index.html?type=bootcamp&plan=backend" class="btn-program">Daftar Sekarang <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="program-card" data-aos="fade-up">
+                    <div class="program-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3 class="program-name">Mobile Developer</h3>
+                    <p class="program-desc">Buat aplikasi mobile native dan cross-platform. Dari Android hingga iOS
+                        dengan Flutter & React Native.</p>
+                    <div class="program-meta-row">
+                        <span><i class="fa-regular fa-clock"></i> 6 Bulan</span>
+                        <span><i class="fa-solid fa-book-open"></i> 110+ Modul</span>
+                    </div>
+                    <ul class="program-highlights">
+                        <li>Flutter & Dart</li>
+                        <li>React Native</li>
+                        <li>App Store Deploy</li>
+                    </ul>
+                    <a href="../buyPage/index.html?type=bootcamp&plan=mobile" class="btn-program">Daftar Sekarang <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="program-card" data-aos="fade-up">
+                    <div class="program-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3 class="program-name">AI Engineer</h3>
+                    <p class="program-desc">Pelajari machine learning, deep learning, dan AI generatif. Bangun model AI
+                        untuk solusi dunia nyata.</p>
+                    <div class="program-meta-row">
+                        <span><i class="fa-regular fa-clock"></i> 6 Bulan</span>
+                        <span><i class="fa-solid fa-book-open"></i> 130+ Modul</span>
+                    </div>
+                    <ul class="program-highlights">
+                        <li>Python & TensorFlow</li>
+                        <li>LLM & Gen AI</li>
+                        <li>MLOps Pipeline</li>
+                    </ul>
+                    <a href="../buyPage/index.html?type=bootcamp&plan=ai" class="btn-program">Daftar Sekarang <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- ALUR BOOTCAMP -->
+    <!-- ============================================= -->
+    <section class="bc-journey">
+        <div class="container">
+            <div class="bc-section-header center">
+                <p class="bc-eyebrow-text">Perjalanan Belajar</p>
+                <h2 class="bc-section-title">Dari nol hingga siap kerja.<br>Dalam 6 bulan.</h2>
+            </div>
+            <div class="journey-timeline">
+                <div class="journey-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Foundation</h3>
+                        <p>Bangun fondasi kuat dengan dasar-dasar programming, algoritma, dan logical thinking. Bulan
+                            1-2.</p>
+                    </div>
+                </div>
+                <div class="journey-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Specialization</h3>
+                        <p>Dalami spesialisasi pilihanmu dengan materi mendalam dan hands-on project. Bulan 2-4.</p>
+                    </div>
+                </div>
+                <div class="journey-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Real-World Project</h3>
+                        <p>Kerjakan proyek nyata bersama tim, simulasi kerja di industri teknologi. Bulan 4-5.</p>
+                    </div>
+                </div>
+                <div class="journey-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Career Launch</h3>
+                        <p>Persiapan karir: portofolio review, mock interview, dan koneksi langsung ke hiring partner.
+                            Bulan 5-6.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- PORTOFOLIO REAL-WORLD -->
+    <!-- ============================================= -->
+    <section class="bc-portfolio" id="portofolio">
+        <div class="container">
+            <div class="bc-section-header">
+                <p class="bc-eyebrow-text">Portofolio Real-World</p>
+                <h2 class="bc-section-title">Bukan tugas biasa.<br>Ini proyek nyata.</h2>
+                <p class="bc-section-desc">Setiap peserta bootcamp akan mengerjakan minimal 5 proyek real-world yang
+                    bisa langsung ditunjukkan ke recruiter dan menjadi portofolio profesional.</p>
+            </div>
+            <div class="portfolio-showcase">
+                <div class="portfolio-item">
+                    <div class="portfolio-mockup">
+                        <div class="mockup-bar">
+                            <span class="m-dot m-red"></span>
+                            <span class="m-dot m-yellow"></span>
+                            <span class="m-dot m-green"></span>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-image">
+                                <img src="../assets/BootcampAssets/E-commerce.jpg" alt="Full-Stack E-Commerce project screenshot">
+                                <div class="mockup-overlay">
+                                    <span>E-Commerce Platform</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h4>Full-Stack E-Commerce</h4>
+                    <p>Bangun platform e-commerce lengkap dengan payment gateway, admin panel, dan analytics dashboard.
+                    </p>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-mockup">
+                        <div class="mockup-bar">
+                            <span class="m-dot m-red"></span>
+                            <span class="m-dot m-yellow"></span>
+                            <span class="m-dot m-green"></span>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-image">
+                                <img src="../assets/BootcampAssets/Ai-chatbot.jpg" alt="AI Chatbot app screenshot">
+                                <div class="mockup-overlay">
+                                    <span>AI Chatbot App</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h4>AI-Powered Application</h4>
+                    <p>Integrasikan model AI ke dalam aplikasi web untuk memberikan pengalaman pengguna yang cerdas.</p>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-mockup">
+                        <div class="mockup-bar">
+                            <span class="m-dot m-red"></span>
+                            <span class="m-dot m-yellow"></span>
+                            <span class="m-dot m-green"></span>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-image">
+                                <img src="../assets/BootcampAssets/social-media.jpg" alt="Social media app screenshot">
+                                <div class="mockup-overlay">
+                                    <span>Social Media App</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h4>Mobile Social App</h4>
+                    <p>Bangun aplikasi mobile dengan fitur real-time chat, feed, dan push notification.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- HIRING PARTNER -->
+    <!-- ============================================= -->
+    <section class="bc-hiring" id="hiring-partner">
+        <div class="container">
+            <div class="bc-section-header center">
+                <p class="bc-eyebrow-text">Hiring Partner</p>
+                <h2 class="bc-section-title">Terhubung langsung<br>dengan perusahaan top.</h2>
+                <p class="bc-section-desc center-desc">Lebih dari 150+ perusahaan teknologi terkemuka telah menjadi
+                    hiring partner Nicoding. Alumni kami bekerja di perusahaan yang mengubah dunia.</p>
+            </div>
+            <div class="hiring-logos">
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/google.png" alt="Logo Google"></div>
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/tokopedia.png" alt="Logo Tokopedia"></div>
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/gojek.png" alt="Logo Gojek"></div>
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/shopee.png" alt="Logo Shopee"></div>
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/traveloka.png" alt="Logo Traveloka"></div>
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/bukalapak.png" alt="Logo Bukalapak"></div>
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/blibli.png" alt="Logo Blibli"></div>
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/dana.png" alt="Logo Dana"></div>
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/ovo.png" alt="Logo OVO"></div>
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/grab.png" alt="Logo Grab"></div>
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/microsoft.png" alt="Logo Microsoft"></div>
+                <div class="hiring-logo-item"><img src="../assets/BootcampAssets/logo/aws.png" alt="Logo AWS"></div>
+            </div>
+            <div class="hiring-cta">
+                <p>Ingin menjadi hiring partner?</p>
+                <a href="#" class="btn-secondary-bc">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- JOB CONNECTOR -->
+    <!-- ============================================= -->
+    <section class="bc-jobconnect" id="job-connector">
+        <div class="container">
+            <div class="jobconnect-layout">
+                <div class="jobconnect-text">
+                    <p class="bc-eyebrow-text">Job Connector</p>
+                    <h2 class="bc-section-title">Lulus bootcamp.<br>Langsung kerja.</h2>
+                    <p class="bc-section-desc">Program Job Connector menghubungkan alumni terbaik langsung dengan
+                        lowongan kerja eksklusif dari hiring partner kami. Bukan sekadar job fair—ini koneksi langsung.
+                    </p>
+                    <div class="jobconnect-features">
+                        <div class="jc-feature">
+                            <div class="jc-icon"><i class="fa-solid fa-briefcase"></i></div>
+                            <div>
+                                <h4>Exclusive Job Listing</h4>
+                                <p>Akses lowongan kerja khusus yang hanya tersedia untuk alumni Nicoding Bootcamp.</p>
+                            </div>
+                        </div>
+                        <div class="jc-feature">
+                            <div class="jc-icon"><i class="fa-solid fa-handshake"></i></div>
+                            <div>
+                                <h4>Direct Interview</h4>
+                                <p>Langsung interview dengan HR tanpa proses screening panjang. Profile kamu sudah
+                                    terverifikasi.</p>
+                            </div>
+                        </div>
+                        <div class="jc-feature">
+                            <div class="jc-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <div>
+                                <h4>Career Mentoring</h4>
+                                <p>Bimbingan karir 1-on-1 termasuk review CV, LinkedIn optimization, dan salary
+                                    negotiation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="jobconnect-visual">
+                    <div class="jc-card-stack">
+                        <div class="jc-card">
+                            <div class="jc-card-header">
+                                <span class="jc-badge open">Open</span>
+                                <span class="jc-company">Tokopedia</span>
+                            </div>
+                            <h4>Frontend Developer</h4>
+                            <p>Jakarta · Full-time · Rp 12-18jt/bulan</p>
+                        </div>
+                        <div class="jc-card">
+                            <div class="jc-card-header">
+                                <span class="jc-badge open">Open</span>
+                                <span class="jc-company">Gojek</span>
+                            </div>
+                            <h4>Backend Engineer</h4>
+                            <p>Jakarta · Full-time · Rp 15-22jt/bulan</p>
+                        </div>
+                        <div class="jc-card">
+                            <div class="jc-card-header">
+                                <span class="jc-badge open">Open</span>
+                                <span class="jc-company">Traveloka</span>
+                            </div>
+                            <h4>Mobile Developer</h4>
+                            <p>Jakarta · Full-time · Rp 14-20jt/bulan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- TESTIMONI -->
+    <!-- ============================================= -->
+    <section class="bc-testimoni" id="testimoni">
+        <div class="container">
+            <div class="bc-section-header center">
+                <p class="bc-eyebrow-text">Testimoni</p>
+                <h2 class="bc-section-title">Apa kata mereka<br>tentang Nicoding Bootcamp.</h2>
+            </div>
+            <div class="testimoni-grid">
+                <div class="testimoni-card">
+                    <div class="testimoni-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimoni-text">"Bootcamp Nicoding benar-benar mengubah karir saya. Dari zero coding
+                        menjadi frontend developer di startup unicorn dalam 8 bulan."</p>
+                    <div class="testimoni-author">
+                        <div class="author-avatar">
+                            <img src="../assets/kisahinspirasi/putra.png" alt="Rina Putri">
+                        </div>
+                        <div>
+                            <strong>Putra Risky</strong>
+                            <span>Frontend Developer di Tokopedia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimoni-card">
+                    <div class="testimoni-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimoni-text">"Mentoring dan code review-nya sangat membantu. Saya belajar best practice
+                        yang tidak pernah saya dapatkan dari belajar sendiri."</p>
+                    <div class="testimoni-author">
+                        <div class="author-avatar">
+                            <img src="../assets/kisahinspirasi/bagus.png" alt="Andi Wijaya">
+                        </div>
+                        <div>
+                            <strong>Bagus Arya</strong>
+                            <span>Backend Engineer di Gojek</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimoni-card">
+                    <div class="testimoni-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimoni-text">"Portofolio real-world dari bootcamp langsung membuat CV saya stand out.
+                        Saya langsung dapat interview di 5 perusahaan."</p>
+                    <div class="testimoni-author">
+                        <div class="author-avatar">
+                            <img src="../assets/kisahinspirasi/erick.png" alt="Sarah Fadila">
+                        </div>
+                        <div>
+                            <strong>Erick Bayu</strong>
+                            <span>Mobile Developer di Traveloka</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- CTA SECTION -->
+    <!-- ============================================= -->
+    <section class="bc-cta">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Siap memulai perjalanan karirmu?</h2>
+                <p>Batch terbaru dibuka dengan kuota terbatas. Daftar sekarang dan dapatkan early bird discount hingga
+                    30%.</p>
+                <div class="cta-actions">
+                    <a href="#" class="btn-primary-bc large">Daftar Bootcamp <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#" class="btn-secondary-bc large">Download Silabus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- FOOTER -->
+    <!-- ============================================= -->
+    <footer class="bc-footer">
+        <div class="container">
+            <div class="footer-divider"></div>
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Information</h4>
+                    <div class="footer-info-item"><strong>Studio</strong><span>Paramount Pictures</span></div>
+                    <div class="footer-info-item"><strong>Jalan</strong><span>Jl. Batik Kumeli No. 50, Sukaluyu</span>
+                    </div>
+                    <div class="footer-info-item"><strong>Kota</strong><span>Kota Bandung Jawa Barat</span></div>
+                    <p class="footer-copyright">© 2026 Dicoding | Nicoding adalah merek milik PT Presentologics.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Company</h4>
+                    <div class="footer-link-item"><strong>Information</strong><a href="#">Tentang Kami</a></div>
+                    <div class="footer-link-item"><strong>Bantuan</strong><a href="#">Hubungi Kami</a></div>
+                    <div class="footer-link-item"><strong>Blog</strong><a href="#">Nicoding/Blog</a></div>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Product</h4>
+                    <div class="footer-link-item"><strong>Bootcamp</strong><a href="#">Semua Program</a></div>
+                    <div class="footer-link-item"><strong>Learning Path</strong><a
+                            href="../index.html#learning-path">Lihat Semua</a></div>
+                    <div class="footer-link-item"><strong>Pricing</strong><a href="../PricingPage/index.html">Lihat
+                            Harga</a></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

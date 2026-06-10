@@ -1,0 +1,1086 @@
+/* queries.css - Responsive Design for NicodinG Website */
+
+
+/* queries.css - TAMBAHKAN di bagian paling atas */
+
+/* ============================================= 
+   HAMBURGER MENU STYLES
+============================================= */
+
+/* Hamburger Button - Hidden by default */
+.hamburger-btn {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 1001;
+    transition: all 0.3s ease;
+}
+
+.hamburger-btn span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background-color: #1d1d1f;
+    border-radius: 2px;
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    position: relative;
+}
+
+.hamburger-btn span:nth-child(1) {
+    margin-bottom: 5px;
+}
+
+.hamburger-btn span:nth-child(2) {
+    margin-bottom: 5px;
+}
+
+/* Hamburger Active State (X) */
+.hamburger-btn.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger-btn.active span:nth-child(2) {
+    opacity: 0;
+    transform: translateX(-20px);
+}
+
+.hamburger-btn.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Mobile Menu Overlay */
+.mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px 40px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-100%);
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.mobile-menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Mobile Menu Links */
+.mobile-menu-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.mobile-menu-links a {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #1d1d1f;
+    text-align: center;
+    transition: all 0.3s ease;
+    opacity: 0;
+    transform: translateY(-20px);
+}
+
+.mobile-menu-overlay.active .mobile-menu-links a {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.mobile-menu-overlay.active .mobile-menu-links a:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.mobile-menu-overlay.active .mobile-menu-links a:nth-child(2) {
+    transition-delay: 0.15s;
+}
+
+.mobile-menu-overlay.active .mobile-menu-links a:nth-child(3) {
+    transition-delay: 0.2s;
+}
+
+.mobile-menu-overlay.active .mobile-menu-links a:nth-child(4) {
+    transition-delay: 0.25s;
+}
+
+.mobile-menu-links a:hover {
+    color: #0071e3;
+    transform: scale(1.05);
+}
+
+/* Mobile Menu Button */
+.mobile-menu-cta {
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 0.4s ease;
+}
+
+.mobile-menu-overlay.active .mobile-menu-cta {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.3s;
+}
+
+.mobile-menu-cta .btn-login-mobile {
+    display: inline-block;
+    background-color: #0071e3;
+    color: #fff;
+    padding: 14px 40px;
+    border-radius: 980px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.mobile-menu-cta .btn-login-mobile:hover {
+    background-color: #0077ED;
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+/* Prevent body scroll when menu is open */
+body.menu-open {
+    overflow: hidden;
+}
+
+/* ============================================= 
+   RESPONSIVE BREAKPOINTS
+============================================= */
+
+/* MEDIUM (769px to 1024px) */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 40px;
+    }
+
+    .navbar-top-inner {
+        padding: 0 40px;
+    }
+
+    .navbar-top-links {
+        gap: 24px;
+    }
+
+    .navbar-top-links a {
+        font-size: 0.88rem;
+    }
+
+    /* ... rest of existing medium styles ... */
+}
+
+/* SMALL (577px to 768px) - Show Hamburger */
+@media (max-width: 768px) {
+
+    /* Show Hamburger Button */
+    .hamburger-btn {
+        display: flex;
+    }
+
+    /* Hide Desktop Links */
+    .navbar-top-links {
+        display: none !important;
+    }
+
+    /* Adjust navbar layout */
+    .navbar-top-inner {
+        justify-content: space-between;
+    }
+
+    /* Desktop login button - hide on small screens */
+    .navbar-top-cta {
+        display: none;
+    }
+
+    /* ... rest of existing tablet styles ... */
+}
+
+/* EXTRA SMALL (Up to 576px) - Mobile */
+@media (max-width: 576px) {
+    .hamburger-btn {
+        display: flex;
+        width: 36px;
+        height: 36px;
+    }
+
+    .hamburger-btn span {
+        width: 20px;
+    }
+
+    .navbar-top-inner {
+        padding: 0 20px;
+        height: 52px;
+    }
+
+    .navbar-top-logo .logo-text {
+        font-size: 1.1rem;
+    }
+
+    /* Mobile Menu Adjustments */
+    .mobile-menu-links {
+        gap: 20px;
+        margin-bottom: 32px;
+    }
+
+    .mobile-menu-links a {
+        font-size: 1.3rem;
+    }
+
+    .mobile-menu-cta .btn-login-mobile {
+        padding: 12px 36px;
+        font-size: 1rem;
+    }
+
+    /* ... rest of existing mobile styles ... */
+}
+
+/* VERY SMALL (Up to 380px) */
+@media (max-width: 380px) {
+    .navbar-top-inner {
+        padding: 0 16px;
+    }
+
+    .navbar-top-logo .logo-text {
+        font-size: 1rem;
+    }
+
+    .hamburger-btn {
+        width: 32px;
+        height: 32px;
+    }
+
+    .hamburger-btn span {
+        width: 18px;
+    }
+
+    .mobile-menu-links a {
+        font-size: 1.2rem;
+    }
+
+    .mobile-menu-cta .btn-login-mobile {
+        padding: 11px 32px;
+        font-size: 0.95rem;
+    }
+}
+
+/* ============================================= 
+   EXTRA LARGE (1441px and above) - Wide Screens
+============================================= */
+@media (min-width: 1441px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .navbar-top-inner {
+        max-width: 1400px;
+    }
+}
+
+/* ============================================= 
+   MEDIUM (769px to 1024px) - Large Tablets/Laptops
+============================================= */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 40px;
+    }
+
+    .navbar-top-inner {
+        padding: 0 40px;
+    }
+
+    .hero-content {
+        padding: 60px 40px 40px;
+    }
+
+    .tab-layout {
+        gap: 40px;
+    }
+
+    .lp-layout {
+        grid-template-columns: 35% 65%;
+        gap: 24px;
+        margin: 0 15px;
+    }
+
+    .scholarship-scroll-wrapper,
+    .alumni-scroll-wrapper {
+        margin: 40px -40px 0;
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    .footer-grid {
+        gap: 40px;
+    }
+}
+
+/* ============================================= 
+   SMALL (577px to 768px) - Tablets
+============================================= */
+@media (max-width: 768px) {
+
+    /* Container */
+    .container {
+        padding: 0 24px;
+    }
+
+    /* Top Navbar */
+    .navbar-top {
+        padding-bottom: 0;
+    }
+
+    .navbar-top-inner {
+        padding: 0 24px;
+        height: 56px;
+        gap: 20px;
+    }
+
+    .navbar-top-links {
+        gap: 20px;
+    }
+
+    .navbar-top-links a {
+        font-size: 0.85rem;
+    }
+
+    /* Capsule Navbar */
+    .navbar-capsule.is-expanded {
+        width: 92vw;
+    }
+
+    /* Hero Section - FIX: Jangan memanjang */
+    .hero-section {
+        min-height: auto;
+        padding-top: 56px;
+        padding-bottom: 60px;
+    }
+
+    .hero-content {
+        padding: 40px 24px 30px;
+    }
+
+
+    .hero-title {
+        font-size: clamp(3rem, 8vw, 5rem);
+        margin-bottom: 24px;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+
+    .hero-desc {
+        font-size: 0.9rem;
+        margin-bottom: 32px;
+    }
+
+    .editor-mockup {
+        max-width: 100%;
+    }
+
+    .nicoding-logo-dark .logo-text-dark {
+        font-size: 1.6rem;
+    }
+
+    /* Why Section */
+    .why-section {
+        padding: 60px 0;
+    }
+
+    .section-title-large {
+        font-size: 2rem;
+    }
+
+    .tab-layout {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .image-side {
+        order: -1;
+        margin-top: 0px;
+    }
+
+    /* Learning Path */
+    .learning-path-section {
+        padding: 60px 0;
+    }
+
+    .lp-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin: 0;
+    }
+
+    .lp-sidebar {
+        position: static;
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 8px;
+        padding-bottom: 8px;
+        scrollbar-width: thin;
+    }
+
+    .lp-cat-btn {
+        white-space: nowrap;
+        flex-shrink: 0;
+        width: fit-content;
+        padding: 10px 25px;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .course-card {
+        padding: 20px 24px;
+    }
+
+    .course-meta {
+        gap: 16px;
+    }
+
+    /* Partners */
+    .partners-section {
+        padding: 60px 0;
+    }
+
+    .partner-item {
+        width: calc(33.333% - 20px);
+    }
+
+    /* Scholarship & Alumni */
+    .scholarship-section {
+        padding: 60px 0 40px;
+    }
+
+    .scholarship-scroll-wrapper,
+    .alumni-scroll-wrapper {
+        margin: 30px -24px 0;
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .scholarship-card {
+        min-width: 260px;
+    }
+
+    .alumni-card {
+        max-width: 300px;
+        aspect-ratio: 16/9;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 40px 0 30px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .section-title-dark {
+        font-size: 1.75rem;
+    }
+
+}
+
+/* ============================================= 
+   EXTRA SMALL (Up to 576px) - Mobile
+============================================= */
+@media (max-width: 576px) {
+
+    /* Container - Padding kiri kanan */
+    .container {
+        padding: 0 20px;
+    }
+
+    /* Top Navbar - FIX: Hapus padding bottom yang bikin jelek */
+    .navbar-top {
+        padding-bottom: 0;
+    }
+
+    .navbar-top-inner {
+        padding: 0 20px;
+        height: 52px;
+        gap: 12px;
+    }
+
+    .navbar-top-logo .logo-text {
+        font-size: 1.1rem;
+    }
+
+    .navbar-top-links {
+        display: none;
+    }
+
+    .btn-login-top {
+        padding: 6px 16px;
+        font-size: 0.85rem;
+    }
+
+    .nicoding-logo-dark .logo-text-dark {
+        font-size: 1.3rem;
+    }
+
+    .section-title-dark {
+        font-size: 1.6rem;
+    }
+
+    /* Capsule Navbar */
+    .navbar-capsule {
+        top: 12px;
+        min-width: 240px;
+        padding: 6px 12px;
+    }
+
+    .navbar-capsule.is-expanded {
+        width: 95vw;
+        padding: 16px;
+        max-height: 85vh;
+    }
+
+    .logo-text {
+        font-size: 15px;
+    }
+
+    .navbar-capsule.is-expanded .logo-text {
+        font-size: 18px;
+    }
+
+    .btn-close-circle {
+        width: 30px;
+        height: 30px;
+        right: 16px;
+    }
+
+    .hero-cards-scroll {
+        gap: 10px;
+    }
+
+    .hero-card {
+        min-width: 240px;
+        height: 140px;
+    }
+
+    .hero-card-overlay {
+        padding: 12px;
+    }
+
+    .hero-card-overlay h3 {
+        font-size: 14px;
+    }
+
+    .hero-card-overlay p {
+        font-size: 11px;
+    }
+
+    .section-title {
+        font-size: 12px;
+    }
+
+    .nav-buttons-row {
+        gap: 6px;
+    }
+
+    .nav-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .learning-paths-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .path-category {
+        padding: 14px;
+    }
+
+    .category-header h4 {
+        font-size: 14px;
+    }
+
+    .path-item {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    .btn-start-learning {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+
+    /* Hero Section - FIX: Jangan memanjang */
+    .hero-section {
+        min-height: auto;
+        padding-top: 52px;
+        padding-bottom: 40px;
+    }
+
+    .hero-content {
+        padding: 30px 20px 20px;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 8px;
+    }
+
+    .hero-desc {
+        font-size: 0.85rem;
+        margin-bottom: 24px;
+    }
+
+    .editor-mockup {
+        border-radius: 12px;
+    }
+
+    .editor-header {
+        padding: 10px 14px;
+    }
+
+    .dot {
+        width: 11px;
+        height: 11px;
+    }
+
+    .editor-title {
+        font-size: 0.75rem;
+    }
+
+    .editor-body {
+        padding: 20px 16px 40px;
+        min-height: 120px;
+    }
+
+    .editor-line {
+        font-size: 0.9rem;
+    }
+
+    /* Why Section */
+    .why-section {
+        padding: 50px 0;
+    }
+
+    .why-header {
+        margin-bottom: 32px;
+    }
+
+    .section-title-large {
+        font-size: 1.75rem;
+        line-height: 1.2;
+    }
+
+    .section-desc {
+        font-size: 0.88rem;
+        margin-top: 12px;
+    }
+
+    .pill-nav {
+        gap: 6px;
+        padding: 4px;
+        margin-bottom: 32px;
+        overflow-x: auto;
+        width: 100%;
+        scrollbar-width: none;
+    }
+
+    .pill-nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .pill-btn {
+        padding: 8px 16px;
+        font-size: 0.8rem;
+    }
+
+    .tab-layout {
+        gap: 24px;
+    }
+
+    .accordion-item {
+        border-radius: 16px;
+    }
+
+    .accordion-header {
+        padding: 14px 16px;
+    }
+
+    .acc-icon {
+        width: 24px;
+        height: 24px;
+        font-size: 0.9rem;
+    }
+
+    .acc-title {
+        font-size: 0.88rem;
+    }
+
+    .accordion-body {
+        padding: 0 16px;
+    }
+
+    .accordion-item.active .accordion-body {
+        padding: 0 16px 16px;
+    }
+
+    .accordion-body p {
+        font-size: 0.82rem;
+    }
+
+    .image-side {
+        margin-top: 0px;
+    }
+
+    /* Learning Path */
+    .learning-path-section {
+        padding: 50px 0;
+    }
+
+    .lp-header {
+        margin-bottom: 32px;
+    }
+
+    .lp-sidebar {
+        gap: 6px;
+        margin-bottom: 16px;
+    }
+
+    .lp-cat-btn {
+        padding: 9px 16px;
+        font-size: 0.82rem;
+        border-radius: 10px;
+    }
+
+    .lp-cat-btn.active {
+        border-radius: 10px;
+    }
+
+    .lp-cat-btn:not(.active):hover {
+        border-radius: 10px;
+    }
+
+    .course-card {
+        padding: 18px 20px;
+        border-radius: 14px;
+    }
+
+    .course-title {
+        font-size: 0.95rem;
+        margin-bottom: 12px;
+    }
+
+    .course-meta {
+        gap: 12px;
+        margin-bottom: 10px;
+    }
+
+    .meta-item {
+        font-size: 0.75rem;
+    }
+
+    .meta-item i {
+        font-size: 0.85rem;
+    }
+
+    .btn-belajar {
+        padding: 7px 16px;
+        font-size: 0.75rem;
+        margin-top: 8px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Partners */
+    .partners-section {
+        padding: 50px 0;
+    }
+
+    .partners-header {
+        margin-bottom: 40px;
+    }
+
+    .partners-grid {
+        gap: 16px;
+    }
+
+    .partner-item {
+        width: calc(50% - 20px);
+        padding: 16px;
+    }
+
+    .partner-item img {
+        height: 40px;
+    }
+
+    /* Scholarship - FIX: Gambar proporsional */
+    .scholarship-section {
+        padding: 50px 0 30px;
+    }
+
+    .scholarship-header {
+        margin-bottom: 32px;
+    }
+
+
+    .section-desc-dark {
+        font-size: 0.88rem;
+    }
+
+    .scholarship-scroll-wrapper,
+    .alumni-scroll-wrapper {
+        margin: 24px -20px 0;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .scholarship-cards-scroll,
+    .alumni-cards-scroll {
+        gap: 16px;
+    }
+
+    .scholarship-card {
+        max-width: 300px;
+        border-radius: 12px;
+        aspect-ratio: 5/4;
+    }
+
+    .sc-window-bar {
+        padding: 8px 12px;
+    }
+
+    .sc-dot {
+        width: 10px;
+        height: 10px;
+    }
+
+    .sc-window-title {
+        font-size: 0.65rem;
+        padding-right: 40px;
+    }
+
+    .sc-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .sc-overlay {
+        padding: 16px 12px 12px;
+    }
+
+    .sc-overlay p {
+        font-size: 0.65rem;
+    }
+
+    /* Alumni - FIX: Gambar proporsional */
+    .alumni-section {
+        padding: 40px 0 60px;
+    }
+
+    .alumni-card {
+        min-width: 280px;
+        border-radius: 12px;
+    }
+
+    .alumni-photo {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .alumni-overlay {
+        padding: 30px 14px 14px;
+    }
+
+    .alumni-overlay h4 {
+        font-size: 0.92rem;
+        margin-bottom: 4px;
+    }
+
+    .alumni-overlay p {
+        font-size: 0.7rem;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 40px 0 30px;
+    }
+
+    .footer-divider {
+        margin-bottom: 32px;
+    }
+
+    .footer-grid {
+        gap: 28px;
+    }
+
+    .footer-col-title {
+        font-size: 0.95rem;
+        margin-bottom: 16px;
+    }
+
+    .footer-info-item,
+    .footer-link-item {
+        margin-bottom: 12px;
+    }
+
+    .footer-info-item strong,
+    .footer-link-item strong {
+        font-size: 0.8rem;
+    }
+
+    .footer-info-item span,
+    .footer-link-item a {
+        font-size: 0.78rem;
+    }
+
+    .footer-copyright {
+        font-size: 0.72rem;
+        margin-top: 16px;
+    }
+
+    .social-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 0.85rem;
+    }
+}
+
+/* ============================================= 
+   VERY SMALL (Up to 380px) - Small Mobile
+============================================= */
+@media (max-width: 380px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .navbar-top-inner {
+        padding: 0 16px;
+    }
+
+    .navbar-top-logo .logo-text {
+        font-size: 1rem;
+    }
+
+    .btn-login-top {
+        padding: 5px 12px;
+        font-size: 0.8rem;
+    }
+
+    .hero-content {
+        padding: 24px 16px 16px;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.9rem;
+    }
+
+    .hero-desc {
+        font-size: 0.8rem;
+    }
+
+    .section-title-large {
+        font-size: 1.5rem;
+    }
+
+    .section-desc {
+        font-size: 0.85rem;
+    }
+
+    .pill-btn {
+        padding: 7px 14px;
+        font-size: 0.75rem;
+    }
+
+    .scholarship-scroll-wrapper,
+    .alumni-scroll-wrapper {
+        margin: 20px -16px 0;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .scholarship-card {
+        min-width: 220px;
+    }
+
+    .alumni-card {
+        min-width: 260px;
+    }
+
+    .section-title-dark {
+        font-size: 1.5rem;
+    }
+
+    .section-desc-dark {
+        font-size: 0.85rem;
+    }
+}
+
+/* ============================================= 
+   LANDSCAPE MODE (Mobile Landscape) - FIX vh issue
+============================================= */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero-section {
+        min-height: auto;
+        padding-top: 52px;
+        padding-bottom: 40px;
+    }
+
+    .hero-content {
+        padding: 30px 20px;
+    }
+
+    .navbar-capsule.is-expanded .expandable-content {
+        max-height: calc(100vh - 80px);
+    }
+}
+
+/* ============================================= 
+   HOVER STATES - Disable on Touch Devices
+============================================= */
+@media (hover: none) and (pointer: coarse) {
+    .course-card:hover {
+        transform: none;
+        box-shadow: none;
+        border-color: rgba(0, 0, 0, 0.07);
+        background: linear-gradient(#ffffff 0%, #f0f4f8 100%);
+    }
+
+    .scholarship-card:hover,
+    .alumni-card:hover {
+        transform: none;
+        box-shadow: none;
+    }
+}

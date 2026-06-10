@@ -1,0 +1,1524 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NicodinG - Bangun Karier Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="queries.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- ============================================= -->
+    <!-- STATIC TOP NAVBAR -->
+    <!-- ============================================= -->
+    <nav class="navbar-top" id="navbarTop">
+        <div class="navbar-top-inner">
+
+            <!-- LOGO -->
+            <div class="navbar-top-logo">
+                <span class="logo-text">NicodinG</span>
+            </div>
+
+            <!-- DESKTOP LINKS -->
+            <div class="navbar-top-links">
+                <a href="Bootcamp/index.html" class="nav-link nav-trigger" data-menu="bootcamp">Bootcamp</a>
+                <a href="PricingPage/index.html" class="nav-link nav-trigger" data-menu="pricing">Pricing</a>
+                <a href="LearningPath/index.html" class="nav-link nav-trigger" data-menu="learning">Learning Path</a>
+                <a href="Curicullum/index.html" class="nav-link nav-trigger" data-menu="curriculum">Curriculum</a>
+            </div>
+
+            <!-- DESKTOP CTA -->
+            <div class="navbar-top-cta">
+                <a href="LoginPagedansignup/index.html" class="btn-login-top">Login</a>
+            </div>
+
+            <!-- HAMBURGER (Mobile Only) -->
+            <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <!-- Apple Style Expand Panel (Desktop Only) -->
+        <div class="apple-nav-panel" id="appleNavPanel" aria-hidden="true">
+
+            <!-- BOOTCAMP -->
+            <section class="apple-menu is-active" data-content="bootcamp">
+                <div class="apple-menu-inner menu-two-col">
+                    <div class="menu-col menu-col-large">
+                        <p class="menu-eyebrow">Bootcamp</p>
+                        <a href="Bootcamp/index.html#nicoding-bootcamp" class="menu-title-link small">Nicoding
+                            Bootcamp</a>
+                        <a href="Bootcamp/index.html#portofolio" class="menu-title-link small">Portofolio Real-World</a>
+                        <a href="Bootcamp/index.html#hiring-partner" class="menu-title-link small">Hiring Partner</a>
+                        <a href="Bootcamp/index.html#job-connector" class="menu-title-link small">Job Connector</a>
+                    </div>
+                    <div class="menu-col">
+                        <p class="menu-eyebrow">Lainnya dari Bootcamp</p>
+                        <a href="Bootcamp/index.html#testimoni" class="menu-link">Testimoni</a>
+                        <a href="Bootcamp/index.html" class="menu-link">Challenge</a>
+                        <a href="Bootcamp/index.html" class="menu-link">Reward</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PRICING -->
+            <section class="apple-menu" data-content="pricing">
+                <div class="apple-menu-inner menu-two-col">
+                    <div class="menu-col menu-col-large">
+                        <p class="menu-eyebrow">Pricing</p>
+                        <a href="PricingPage/index.html#paket-frontend" class="menu-title-link small">Paket Web Front
+                            End</a>
+                        <a href="PricingPage/index.html#paket-backend" class="menu-title-link small">Paket Backend
+                            Developer</a>
+                        <a href="PricingPage/index.html#paket-mobile" class="menu-title-link small">Paket Mobile
+                            Developer</a>
+                        <a href="PricingPage/index.html#paket-ai" class="menu-title-link small">Paket AI Engineer</a>
+                    </div>
+                    <div class="menu-col">
+                        <p class="menu-eyebrow">Langganan</p>
+                        <a href="PricingPage/index.html#langganan-learning-path" class="menu-link">Langganan Learning
+                            Path</a>
+                        <a href="PricingPage/index.html#langganan-plus" class="menu-link">Langganan Plus</a>
+                        <a href="PricingPage/index.html#langganan-single" class="menu-link">Langganan Single Course</a>
+                        <a href="PricingPage/index.html#testimoni-preview" class="menu-link">Testimoni Preview Class</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LEARNING PATH -->
+            <section class="apple-menu" data-content="learning">
+                <div class="apple-menu-inner">
+                    <div class="menu-col menu-col-full">
+                        <p class="menu-eyebrow">Learning Path</p>
+                        <div class="menu-links-grid">
+                            <a href="LearningPath/index.html#ai" class="menu-title-link small">AI Engineer</a>
+                            <a href="LearningPath/index.html#frontend" class="menu-title-link small">Front-End Web
+                                Developer</a>
+                            <a href="LearningPath/index.html#react" class="menu-title-link small">React Developer</a>
+                            <a href="LearningPath/index.html#backend-py" class="menu-title-link small">Back-End
+                                Developer Python</a>
+                            <a href="LearningPath/index.html#backend-js" class="menu-title-link small">JS Back-End
+                                Developer</a>
+                            <a href="LearningPath/index.html#data" class="menu-title-link small">Data Science</a>
+                            <a href="LearningPath/index.html#mobile" class="menu-title-link small">Mobile Developer</a>
+                            <a href="LearningPath/index.html#more" class="menu-title-link small">Infrastructure dan
+                                Cloud</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CURRICULUM -->
+            <section class="apple-menu" data-content="curriculum">
+                <div class="apple-menu-inner">
+                    <div class="menu-col menu-col-full">
+                        <p class="menu-eyebrow">Curriculum</p>
+                        <div class="menu-links-grid">
+                            <a href="Curicullum/index.html#ai" class="menu-title-link small">Artificial Intelligence</a>
+                            <a href="Curicullum/index.html#data" class="menu-title-link small">Data Science</a>
+                            <a href="Curicullum/index.html#frontend" class="menu-title-link small">Web Front-End
+                                Developer</a>
+                            <a href="Curicullum/index.html#backend" class="menu-title-link small">Back-End
+                                Development</a>
+                            <a href="Curicullum/index.html#mobile" class="menu-title-link small">Mobile Development</a>
+                            <a href="Curicullum/index.html#cloud" class="menu-title-link small">Infrastructure &
+                                Cloud</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </nav>
+
+    <!-- Scrim blur bawah -->
+    <div class="apple-nav-scrim" id="appleNavScrim"></div>
+
+    <!-- ============================================= -->
+    <!-- MOBILE MENU OVERLAY -->
+    <!-- ============================================= -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+        <div class="mobile-menu-links">
+            <a href="Bootcamp/index.html">Bootcamp</a>
+            <a href="PricingPage/index.html">Pricing</a>
+            <a href="LearningPath/index.html">Learning Path</a>
+            <a href="Curicullum/index.html">Curriculum</a>
+        </div>
+
+        <div class="mobile-menu-cta">
+            <a href="LoginPagedansignup/index.html" class="btn-login-mobile">Login</a>
+        </div>
+    </div>
+
+    <!-- ============================================= -->
+    <!-- FLOATING CAPSULE NAVBAR - APPLE STYLE -->
+    <!-- ============================================= -->
+    <div class="navbar-capsule" id="navbarCapsule">
+        <div class="navbar-capsule-inner">
+            <!-- Logo & Close Button -->
+            <div class="capsule-header">
+                <div class="capsule-logo">
+                    <span class="logo-text">Nicoding</span>
+                </div>
+            </div>
+
+            <!-- Regular Buttons (hidden when expanded) -->
+            <div class="capsule-buttons" id="capsuleButtons">
+                <button class="btn-explore" id="btnExplore">Explore</button>
+                <a href="LoginPagedansignup/index.html" class="btn-login-capsule">Login</a>
+            </div>
+            <button class="btn-close-circle" id="btnCloseCircle">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <path d="M1 1L13 13M1 13L13 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Expandable Content -->
+        <div class="expandable-content" id="expandableContent">
+
+            <!-- Image Cards Slider -->
+            <div class="hero-cards-container">
+                <div class="hero-cards-scroll">
+                    <div class="hero-card">
+                        <img src="assets/kisahinspirasi/abid.png" alt="Coding">
+                        <div class="hero-card-overlay">
+                            <h3>Mulai Karir Tech</h3>
+                            <p>Dari pemula hingga expert</p>
+                        </div>
+                    </div>
+                    <div class="hero-card">
+                        <img src="assets/kisahinspirasi/bagus.png" alt="Team">
+                        <div class="hero-card-overlay">
+                            <h3>Belajar Bersama</h3>
+                            <p>Komunitas 100K+ learners</p>
+                        </div>
+                    </div>
+                    <div class="hero-card">
+                        <img src="assets/kisahinspirasi/erick.png" alt="Learning">
+                        <div class="hero-card-overlay">
+                            <h3>Project Real</h3>
+                            <p>Langsung praktik ke industri</p>
+                        </div>
+                    </div>
+                    <div class="hero-card">
+                        <img src="assets/kisahinspirasi/putra.png" alt="Career">
+                        <div class="hero-card-overlay">
+                            <h3>Siap Kerja</h3>
+                            <p>Job-ready dalam 6 bulan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="content-divider"></div>
+
+            <!-- Overview Text -->
+            <h3 class="section-title">Overview</h3>
+
+            <!-- Navigation Buttons -->
+            <div class="nav-buttons-row">
+                <a href="#learning-path" class="nav-btn">
+                    <span class="nav-btn-icon"></span>
+                    <span>Learning Path</span>
+                </a>
+                <a href="#kerja-sama" class="nav-btn">
+                    <span class="nav-btn-icon"></span>
+                    <span>Kerja Sama</span>
+                </a>
+                <a href="#beasiswa" class="nav-btn">
+                    <span class="nav-btn-icon"></span>
+                    <span>Program Beasiswa</span>
+                </a>
+                <a href="#alumni" class="nav-btn">
+                    <span class="nav-btn-icon"></span>
+                    <span>Kisah Alumni</span>
+                </a>
+            </div>
+
+            <!-- Learning Paths Grid -->
+            <div class="learning-paths-grid">
+
+                <!-- Artificial Intelligence -->
+                <div class="path-category">
+                    <div class="categoryGrouping">
+                        <div class="category-header">
+                            <div class="category-icon"></div>
+                            <h4>Artificial Intelligence</h4>
+                        </div>
+                        <div class="category-list">
+                            <span class="path-item">AI Engineer</span>
+                            <span class="path-item">Gen AI Engineer</span>
+                            <span class="path-item">MLOps Engineer</span>
+                        </div>
+                    </div>
+                    <a href="Curicullum/index.html#ai" class="btn-start-learning">
+                        Belajar Sekarang
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Data Science -->
+                <div class="path-category">
+                    <div class="categoryGrouping">
+                        <div class="category-header">
+                            <div class="category-icon"></div>
+                            <h4>Data Science</h4>
+                        </div>
+                        <div class="category-list">
+                            <span class="path-item">Data Scientist</span>
+                            <span class="path-item">Data Analyst</span>
+                        </div>
+                    </div>
+
+                    <a href="Curicullum/index.html#data" class="btn-start-learning">
+                        Belajar Sekarang
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Front-End -->
+                <div class="path-category">
+                    <div class="categoryGrouping">
+                        <div class="category-header">
+                            <div class="category-icon"></div>
+                            <h4>Front-End Development</h4>
+                        </div>
+                        <div class="category-list">
+                            <span class="path-item">Front-End Web Developer</span>
+                            <span class="path-item">React Developer</span>
+                        </div>
+                    </div>
+
+                    <a href="Curicullum/index.html#frontend" class="btn-start-learning">
+                        Belajar Sekarang
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Back-End -->
+                <div class="path-category">
+                    <div class="categoryGrouping">
+
+                    </div>
+                    <div class="category-header">
+                        <div class="category-icon"></div>
+                        <h4>Back-End Development</h4>
+                    </div>
+                    <div class="category-list">
+                        <span class="path-item">Back-End Developer Python</span>
+                        <span class="path-item">Back-End Developer JavaScript</span>
+                    </div>
+                    <a href="Curicullum/index.html#backend" class="btn-start-learning">
+                        Belajar Sekarang
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Mobile Development -->
+                <div class="path-category">
+                    <div class="categoryGrouping">
+                        <div class="category-header">
+                            <div class="category-icon"></div>
+                            <h4>Mobile Development</h4>
+                        </div>
+                        <div class="category-list">
+                            <span class="path-item">Android Developer</span>
+                            <span class="path-item">iOS Developer</span>
+                            <span class="path-item">Multi-Platform App Developer</span>
+                        </div>
+                    </div>
+                    <a href="Curicullum/index.html#mobile" class="btn-start-learning">
+                        Belajar Sekarang
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Infrastructure & Cloud -->
+                <div class="path-category">
+                    <div class="categoryGrouping">
+                        <div class="category-header">
+                            <div class="category-icon"></div>
+                            <h4>Infrastructure & Cloud</h4>
+                        </div>
+                        <div class="category-list">
+                            <span class="path-item">DevOps Engineer</span>
+                            <span class="path-item">Google Cloud Professional</span>
+                        </div>
+                    </div>
+                    <a href="Curicullum/index.html#cloud" class="btn-start-learning">
+                        Belajar Sekarang
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ============================================= -->
+    <!-- HERO SECTION -->
+    <!-- ============================================= -->
+    <section class="hero-section" id="hero">
+        <div class="hero-bg-overlay">
+            <img src="assets/heroimage.png" alt="Hero Background" class="hero-bg-img">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                NicodinG
+            </h1>
+            <p class="hero-subtitle">Bangun Karier sebagai Talenta Digital Mulai dari Nol hingga Expert</p>
+            <p class="hero-desc">Belajar teknologi dengan kurikulum standar industri dan dapatkan code review langsung
+                dari para ahli.</p>
+
+            <!-- Text Editor Mockup -->
+            <div class="editor-mockup">
+                <div class="editor-header">
+                    <div class="editor-dots">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                    </div>
+                    <div class="editor-title">impianSaya.txt</div>
+                </div>
+                <div class="editor-body">
+                    <div class="editor-line">
+                        <span class="editor-text" id="typingText"></span><span class="cursor">|</span>
+                    </div>
+                    <div class="editor-line empty-line"></div>
+                    <div class="editor-line empty-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- MENGAPA NICODING SECTION -->
+    <!-- ============================================= -->
+    <section class="why-section" id="why">
+        <div class="container">
+            <div class="why-header">
+                <h2 class="section-title-large">Mengapa Nicoding<br>adalah tempat<br>pembelajaran coding<br>terbaik?
+                </h2>
+            </div>
+
+            <!-- Pill Navigation -->
+            <div class="pill-nav">
+                <button class="pill-btn active" data-tab="global">
+                    Global Standard
+                </button>
+                <button class="pill-btn" data-tab="review">
+                    Code Review
+                </button>
+                <button class="pill-btn" data-tab="learning">
+                    Learning Intelligence
+                </button>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="tab-content-wrapper">
+                <!-- Global Standard Tab -->
+                <div class="tab-pane active" id="tab-global">
+                    <div class="tab-layout">
+                        <div class="accordion-side">
+                            <!-- Accordion Item 1 - Active by default -->
+                            <div class="accordion-item active">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <div class="accordion-header-content">
+                                        <span class="acc-icon">+</span>
+                                        <span class="acc-title">Kurikulum Standar Global</span>
+                                    </div>
+                                </div>
+                                <div class="accordion-body">
+                                    <p> Kurikulum kami dirancang bersama para
+                                        profesional industri teknologi global, memastikan materi yang relevan dan
+                                        up-to-date dengan standar internasional tertinggi.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <div class="accordion-header-content">
+                                        <span class="acc-icon">+</span>
+                                        <span class="acc-title">Materi Relevan Terbaru</span>
+                                    </div>
+                                </div>
+                                <div class="accordion-body">
+                                    <p>Konten pembelajaran diperbarui secara berkala mengikuti perkembangan teknologi
+                                        terkini. Kami memastikan kamu selalu belajar hal yang paling relevan di industri
+                                        saat ini.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <div class="accordion-header-content">
+                                        <span class="acc-icon">+</span>
+                                        <span class="acc-title">Fleksibel dan Mandiri</span>
+                                    </div>
+                                </div>
+                                <div class="accordion-body">
+                                    <p>Belajar kapan saja dan di mana saja sesuai dengan jadwal dan kecepatan belajarmu.
+                                        Platform kami mendukung pembelajaran mandiri yang efektif dan menyenangkan.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="image-side">
+                            <img src="assets/carouselimg/finish/bumi.png"
+                                alt="Global Standard" class="tab-image active" id="img-global-1">
+                            <img src="assets/carouselimg/finish/Buku.png"
+                                alt="Materi Relevan" class="tab-image" id="img-global-2">
+                            <img src="assets/carouselimg/finish/flexbicep.png"
+                                alt="Fleksibel" class="tab-image" id="img-global-3">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Code Review Tab -->
+                <div class="tab-pane" id="tab-review">
+                    <div class="tab-layout">
+                        <div class="accordion-side">
+                            <div class="accordion-item active">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <div class="accordion-header-content">
+                                        <span class="acc-icon">+</span>
+                                        <span class="acc-title">Review oleh Expert</span>
+                                    </div>
+                                </div>
+                                <div class="accordion-body">
+                                    <p> Setiap submission kamu akan di-review
+                                        langsung oleh para expert berpengalaman di bidangnya. Dapatkan feedback
+                                        konstruktif yang membantu kamu berkembang lebih cepat.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <div class="accordion-header-content">
+                                        <span class="acc-icon">+</span>
+                                        <span class="acc-title">Feedback Terstruktur</span>
+                                    </div>
+                                </div>
+                                <div class="accordion-body">
+                                    <p>Feedback yang diberikan terstruktur dan actionable. Kamu akan tahu persis apa
+                                        yang perlu diperbaiki dan bagaimana cara memperbaikinya dengan benar.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <div class="accordion-header-content">
+                                        <span class="acc-icon">+</span>
+                                        <span class="acc-title">Best Practice Industry</span>
+                                    </div>
+                                </div>
+                                <div class="accordion-body">
+                                    <p>Pelajari best practice yang digunakan di industri teknologi terkemuka. Code kamu
+                                        akan dievaluasi berdasarkan standar kualitas yang sama dengan yang digunakan
+                                        perusahaan top dunia.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="image-side">
+                            <img src="assets/carouselimg/finish/socrateslaptop.png"
+                                alt="Code Review" class="tab-image active" id="img-review-1">
+                            <img src="assets/carouselimg/finish/anime.png"
+                                alt="Feedback" class="tab-image" id="img-review-2">
+                            <img src="assets/carouselimg/finish/cewekbuku.png"
+                                alt="Best Practice" class="tab-image" id="img-review-3">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Learning Intelligence Tab -->
+                <div class="tab-pane" id="tab-learning">
+                    <div class="tab-layout">
+                        <div class="accordion-side">
+                            <div class="accordion-item active">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <div class="accordion-header-content">
+                                        <span class="acc-icon">+</span>
+                                        <span class="acc-title">AI-Powered Learning</span>
+                                    </div>
+                                </div>
+                                <div class="accordion-body">
+                                    <p> Sistem kecerdasan buatan kami menganalisis
+                                        pola belajarmu dan memberikan rekomendasi konten yang paling sesuai dengan
+                                        kebutuhan dan tujuan karirmu.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <div class="accordion-header-content">
+                                        <span class="acc-icon">+</span>
+                                        <span class="acc-title">Adaptive Assessment</span>
+                                    </div>
+                                </div>
+                                <div class="accordion-body">
+                                    <p>Sistem penilaian adaptif yang menyesuaikan tingkat kesulitan soal berdasarkan
+                                        kemampuanmu saat ini. Sehingga kamu selalu belajar di level yang tepat dan
+                                        optimal.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <div class="accordion-header-content">
+                                        <span class="acc-icon">+</span>
+                                        <span class="acc-title">Progress Analytics</span>
+                                    </div>
+                                </div>
+                                <div class="accordion-body">
+                                    <p>Dashboard analytics yang komprehensif untuk memantau perkembangan belajarmu.
+                                        Lihat seberapa jauh kamu telah berkembang dan apa yang perlu ditingkatkan
+                                        selanjutnya.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="image-side">
+                            <img src="assets/carouselimg/finish/ailaptop.png"
+                                alt="AI Learning" class="tab-image active" id="img-learning-1">
+                            <img src="assets/carouselimg/finish/magora.png"
+                                alt="Adaptive" class="tab-image" id="img-learning-2">
+                            <img src="assets/carouselimg/finish/mbappe.png"
+                                alt="Analytics" class="tab-image" id="img-learning-3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- LEARNING PATH SECTION -->
+    <!-- ============================================= -->
+    <section class="learning-path-section" id="learning-path">
+        <div class="container">
+            <div class="lp-header">
+                <h2 class="section-title-large">Learning Path</h2>
+                <p class="section-desc">Semua kurikulum Dicoding dirancang bersama para profesional dari industri.
+                    Dicoding juga telah dipercaya oleh berbagai perusahaan teknologi terdepan sebagai partner resmi.</p>
+            </div>
+
+            <div class="lp-layout">
+                <!-- Sidebar Categories -->
+                <div class="lp-sidebar">
+                    <button class="lp-cat-btn active" data-category="ai">AI Engineer</button>
+                    <button class="lp-cat-btn" data-category="frontend">Front-End Web Developer</button>
+                    <button class="lp-cat-btn" data-category="react">React Developer</button>
+                    <button class="lp-cat-btn" data-category="backend-py">Back-End Developer Python</button>
+                    <button class="lp-cat-btn" data-category="backend-js">JS Back-End Developer</button>
+                    <button class="lp-cat-btn" data-category="data">Data Science</button>
+                    <button class="lp-cat-btn" data-category="mobile">Mobile Developer</button>
+                    <button class="lp-cat-btn" data-category="more">Infrastructure dan cloud</button>
+                </div>
+
+                <!-- Course Cards -->
+                <div class="lp-cards" id="lpCards">
+                    <!-- AI Engineer Courses -->
+                    <div class="course-cards-group active" data-group="ai">
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Dasar AI</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 10 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.9</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Pemula</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 39 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 230.458 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#ai" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Prompt Engineering untuk Software Developer</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 8 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Pemula</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 39 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 170.408 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#ai" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Memulai Pemrograman dengan Python</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 60 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.9</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Pemula</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 91 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 230.458 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#ai" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Machine Learning untuk Pemula</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 90 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Dasar</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 117 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 230.458 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#ai" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Fundamental Deep Learning</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 110
+                                    Jam belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.9</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Lanjutan</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 145 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 230.458 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#ai" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend Courses -->
+                    <div class="course-cards-group" data-group="frontend">
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Dasar HTML & CSS</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 20 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.9</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Pemula</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 45 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 189.234 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#frontend" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar JavaScript Modern</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 45 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 78 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 165.789 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#frontend" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Membuat Front-End Web untuk Pemula</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 89 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 108 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 165.789 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#frontend" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Fundamental Web Developer</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 75 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.7</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 102 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 143.567 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#frontend" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Pengembangan Web Intermediate</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 80 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.7</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 110 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 123.567 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#frontend" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- React Courses -->
+                    <div class="course-cards-group" data-group="react">
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Dasar React JS</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 30 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.9</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 55 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 120.345 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#react" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">React Advanced - State Management</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 50 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Lanjutan</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 88 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 98.123 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#react" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Membuat Aplikasi Web dengan React</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 67 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Lanjutan</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 108 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 98.123 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#react" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Fundamental Aplikasi Web dengan React</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 78 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Lanjutan</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 88 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 91.123 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#react" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Menjadi React Web Developer Expert</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 103
+                                    Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Lanjutan</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 127 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 80.123 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#react" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend Python -->
+                    <div class="course-cards-group" data-group="backend-py">
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Backend dengan Python & Django</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 80 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 110 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 87.654 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#backend-py" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Back-End Pemula dengan Python</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 70 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.9</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 67 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 76.432 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#backend-py" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Fundamental Back-End dengan Python</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 60 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.9</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 70 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 76.432 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#backend-py" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Menjadi Google Cloud Architect</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 35 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.9</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 27 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 76.432 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#backend-py" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend JS -->
+                    <div class="course-cards-group" data-group="backend-js">
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Dasar Pemrograman JavaScript</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 80 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 110 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 87.654 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#backend-js" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Back-End Pemula dengan JavaScript</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 70 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 87 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 112.345 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#backend-js" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Menjadi Back-End Developer Expert dengan JavaScript</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 90 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 109 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 112.345 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#backend-js" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Belajar Backend dengan Node.js</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 55 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 89 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 112.345 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#backend-js" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Express.js & MongoDB</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 35 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.7</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 58 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 89.765 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#backend-js" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data -->
+                    <div class="course-cards-group" data-group="data">
+                        <div class="course-card">
+                            <h3 class="course-title">Data Scientist</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 55 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 68 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 67.345 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#data" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Data Analyst</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 35 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.7</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 58 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 89.765 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#data" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile -->
+                    <div class="course-cards-group" data-group="mobile">
+                        <div class="course-card">
+                            <h3 class="course-title">Android Developer</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 65 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 101 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 112.345 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#mobile" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">iOS Developer</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 78 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.7</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 76 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 89.765 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#mobile" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">Multi-Platform app Developer</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 120
+                                    Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.7</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 98 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 89.765 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#mobile" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- More -->
+                    <div class="course-cards-group" data-group="more">
+                        <div class="course-card">
+                            <h3 class="course-title">Cloud Computing dengan googlecloud</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 65 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.9</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Menengah</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 95 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 76.543 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#more" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                        <div class="course-card">
+                            <h3 class="course-title">DevOps & CI/CD Pipeline</h3>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-clock" style="color:#22c55e"></i> 85 Jam
+                                    belajar</span>
+                                <span class="meta-item"><i class="fa-solid fa-star" style="color:#eab308"></i>
+                                    4.8</span>
+                                <span class="meta-item"><i class="fa-solid fa-chart-simple" style="color:#3b82f6"></i>
+                                    Lanjutan</span>
+                            </div>
+                            <div class="course-meta">
+                                <span class="meta-item"><i class="fa-regular fa-bookmark"></i> 123 Modul</span>
+                                <span class="meta-item"><i class="fa-regular fa-face-smile"></i> 54.321 Siswa
+                                    Terdaftar</span>
+                                <a href="LearningPath/index.html#more" class="btn-belajar">Belajar Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- TECH PARTNERS SECTION -->
+    <!-- ============================================= -->
+    <section class="partners-section" id="kerja-sama">
+        <div class="container">
+            <div class="partners-header">
+                <div class="nicoding-logo-small">
+                    <span>NicodinG</span>
+                </div>
+                <h2 class="section-title-large">Bekerja sama dengan<br>tech principal global</h2>
+                <p class="section-desc">Bekerja sama dengan Tech Principal (Prinsipal Teknologi) tingkat global adalah
+                    kesempatan emas untuk meningkatkan standar profesionalisme, teknis, dan pola pikir strategis Anda.
+                </p>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-item">
+                    <img src="assets/logoKerjasama/IBM.png" alt="">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/logoKerjasama/google.png" alt="">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/logoKerjasama/googleeducationpartner.png" alt="">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/logoKerjasama/googledevelopers.png" alt="">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/logoKerjasama/googlecloud.png" alt="">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/logoKerjasama/googleworkspace.png" alt="">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/logoKerjasama/metatechprovider.png" alt="">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/logoKerjasama/awstrainingpartner.png" alt="">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/logoKerjasama/microsoft.png" alt="">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/logoKerjasama/microsoftclo.png" alt="">
+                </div>
+                <div class="partner-item">
+                    <img src="assets/logoKerjasama/microsoftlearningpartner.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================= -->
+    <!-- DARK SECTION START -->
+    <!-- ============================================= -->
+    <div class="dark-section" id="darkSection">
+
+        <!-- ============================================= -->
+        <!-- SCHOLARSHIP SECTION -->
+        <!-- ============================================= -->
+        <section class="scholarship-section" id="beasiswa">
+            <div class="container">
+                <div class="scholarship-header">
+                    <div class="nicoding-logo-dark">
+                        <span class="logo-text-dark">NicodinG</span>
+                    </div>
+                    <h2 class="section-title-dark">Program Beasiswa Terbaru</h2>
+                    <p class="section-desc-dark">Bekerja sama dengan berbagai mitra dari sektor industri dan pendidikan,
+                        kami menyelenggarakan beragam program beasiswa yang mencakup pelatihan teknis hingga sertifikasi
+                        profesional, demi mempercepat ketersediaan talenta digital kompeten yang siap membangun masa
+                        depan Indonesia.</p>
+                </div>
+
+                <!-- Scholarship Cards Horizontal Scroll -->
+                <div class="scholarship-scroll-wrapper">
+                    <div class="scholarship-cards-scroll">
+                        <!-- Card 1 -->
+                        <div class="scholarship-card">
+                            <div class="sc-window-bar">
+                                <div class="sc-dots">
+                                    <span class="sc-dot sc-red"></span>
+                                    <span class="sc-dot sc-yellow"></span>
+                                    <span class="sc-dot sc-green"></span>
+                                </div>
+                                <span class="sc-window-title">AWS Academy 2026</span>
+                            </div>
+                            <div class="sc-content">
+                                <img src="assets/beasiswa/aws.png" alt="AWS Academy" class="sc-image">
+                                <div class="sc-overlay">
+                                    <p>Program pelatihan cloud computing bersertifikat AWS untuk mempersiapkan talenta
+                                        digital masa depan.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="scholarship-card">
+                            <div class="sc-window-bar">
+                                <div class="sc-dots">
+                                    <span class="sc-dot sc-red"></span>
+                                    <span class="sc-dot sc-yellow"></span>
+                                    <span class="sc-dot sc-green"></span>
+                                </div>
+                                <span class="sc-window-title">Microsoft Elevate Training Center</span>
+                            </div>
+                            <div class="sc-content">
+                                <img src="assets/beasiswa/elevate.png" alt="Microsoft Elevate" class="sc-image">
+                                <div class="sc-overlay">
+                                    <p>Program pelatihan teknologi informasi dirancang dengan standar tinggi untuk
+                                        mempersiapkan lulusan dengan keterampilan yang siap diterapkan dalam dunia
+                                        kerja.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="scholarship-card">
+                            <div class="sc-window-bar">
+                                <div class="sc-dots">
+                                    <span class="sc-dot sc-red"></span>
+                                    <span class="sc-dot sc-yellow"></span>
+                                    <span class="sc-dot sc-green"></span>
+                                </div>
+                                <span class="sc-window-title">Bootcamp NicodinG 2026</span>
+                            </div>
+                            <div class="sc-content">
+                                <img src="assets/beasiswa/bootcamp.png" alt="Bootcamp" class="sc-image">
+                                <div class="sc-overlay">
+                                    <p>Bootcamp intensif yang bertujuan untuk menghasilkan lulusan berkualitas sesuai
+                                        dengan standar industri teknologi terkini.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="scholarship-card">
+                            <div class="sc-window-bar">
+                                <div class="sc-dots">
+                                    <span class="sc-dot sc-red"></span>
+                                    <span class="sc-dot sc-yellow"></span>
+                                    <span class="sc-dot sc-green"></span>
+                                </div>
+                                <span class="sc-window-title">CodingCamp 2026 DBS Foundation</span>
+                            </div>
+                            <div class="sc-content">
+                                <img src="assets/beasiswa/dbs.png" alt="DBS Foundation" class="sc-image">
+                                <div class="sc-overlay">
+                                    <p>Program pelatihan teknologi informasi dirancang dengan standar tinggi untuk
+                                        mempersiapkan lulusan dengan keterampilan yang siap diterapkan dalam dunia
+                                        kerja.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="scholarship-card">
+                            <div class="sc-window-bar">
+                                <div class="sc-dots">
+                                    <span class="sc-dot sc-red"></span>
+                                    <span class="sc-dot sc-yellow"></span>
+                                    <span class="sc-dot sc-green"></span>
+                                </div>
+                                <span class="sc-window-title">Pijak & IBM SkillsBuild - Flash Class</span>
+                            </div>
+                            <div class="sc-content">
+                                <img src="assets/beasiswa/pijak.png" alt="IBM SkillsBuild" class="sc-image">
+                                <div class="sc-overlay">
+                                    <p>Program Pijak berkolaborasi dengan IBM SkillsBuild menghadirkan pelatihan
+                                        teknologi progresif berstandar industri dengan fokus pada AI.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================= -->
+        <!-- ALUMNI SECTION -->
+        <!-- ============================================= -->
+        <section class="alumni-section" id="alumni">
+            <div class="container">
+                <h2 class="section-title-dark">Kisah Alumni Nicoding yang Inspiratif</h2>
+                <p class="section-desc-dark">Bergabunglah dengan ribuan alumni yang telah berhasil membangun karir
+                    impian mereka. Dapatkan sertifikat yang membuktikan pengetahuan fundamental serta keterampilan
+                    nyata.</p>
+
+                <!-- Alumni Cards Horizontal Scroll -->
+                <div class="alumni-scroll-wrapper">
+                    <div class="alumni-cards-scroll">
+                        <div class="alumni-card">
+                            <img src="assets/kisahinspirasi/putra.png" alt="Putra Risky" class="alumni-photo">
+                            <div class="alumni-overlay">
+                                <h4>Putra Risky</h4>
+                                <p>Putra, Dahulu seorang pemain mobile legends sekarang menjadi Ceo Mobile legends kisah
+                                    inspiratif player xavier.</p>
+                            </div>
+                        </div>
+                        <div class="alumni-card">
+                            <img src="assets/kisahinspirasi/halim.png" alt="Halim Denianto" class="alumni-photo">
+                            <div class="alumni-overlay">
+                                <h4>Halim Denianto</h4>
+                                <p>Halim, Dahulu seorang pemain mobile legends sekarang menjadi Ceo Mobile legends kisah
+                                    inspiratif player xavier.</p>
+                            </div>
+                        </div>
+                        <div class="alumni-card">
+                            <img src="assets/kisahinspirasi/abid.png" alt="Abidin Jaenal" class="alumni-photo">
+                            <div class="alumni-overlay">
+                                <h4>Abidin Jaenal</h4>
+                                <p>Abidin, Dahulu seorang pemain mobile legends sekarang menjadi Ceo Mobile legends
+                                    kisah inspiratif player xavier.</p>
+                            </div>
+                        </div>
+                        <div class="alumni-card">
+                            <img src="assets/kisahinspirasi/bagus.png" alt="Rizky Pratama" class="alumni-photo">
+                            <div class="alumni-overlay">
+                                <h4>Bagus Yamal</h4>
+                                <p>Bagus dari pengusaha kertas menjadi pemain sepak bola internasional dan memenangkan
+                                    ucl bersama barca</p>
+                            </div>
+                        </div>
+                        <div class="alumni-card">
+                            <img src="assets/kisahinspirasi/erick.png" alt="Sari Dewi" class="alumni-photo">
+                            <div class="alumni-overlay">
+                                <h4>Erick jr</h4>
+                                <p>Erick dari penanam tembakau menjadi pemain muda berbakat di madrid dengan
+                                    39 gol dalam 1
+                                    musimnya.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================= -->
+        <!-- FOOTER -->
+        <!-- ============================================= -->
+        <footer class="footer" id="footer">
+            <div class="container">
+                <div class="footer-divider"></div>
+                <div class="footer-grid">
+                    <!-- Information Column -->
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Information</h4>
+                        <div class="footer-info-item">
+                            <strong>Studio</strong>
+                            <span>Paramount Pictures</span>
+                        </div>
+                        <div class="footer-info-item">
+                            <strong>Jalan</strong>
+                            <span>Jl. Batik Kumeli No. 50, Sukaluyu</span>
+                        </div>
+                        <div class="footer-info-item">
+                            <strong>Kecamatan</strong>
+                            <span>Kec. Cibeunying Kaler</span>
+                        </div>
+                        <div class="footer-info-item">
+                            <strong>Kota</strong>
+                            <span>Kota Bandung Jawa Barat</span>
+                        </div>
+                        <p class="footer-copyright">© 2026 Dicoding | Nicoding adalah merek milik PT Presentologics,
+                            perusahaan induk dari PT Dicoding Akademi Indonesia.</p>
+                    </div>
+
+                    <!-- Company Column -->
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Company</h4>
+                        <div class="footer-link-item">
+                            <strong>Information</strong>
+                            <a href="#">Tentang Kami</a>
+                        </div>
+                        <div class="footer-link-item">
+                            <strong>Bantuan</strong>
+                            <a href="#">Hubungi Kami</a>
+                        </div>
+                        <div class="footer-link-item">
+                            <strong>Blog</strong>
+                            <a href="#">Nicoding/Blog</a>
+                        </div>
+                        <div class="footer-link-item">
+                            <strong>Social Media</strong>
+                            <a href="#">@Nicoding</a>
+                        </div>
+                        <div class="footer-social">
+                            <a href="#" class="social-icon"><i class="fa-brands fa-tiktok"></i></a>
+                            <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Product Column -->
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Product</h4>
+                        <div class="footer-link-item">
+                            <strong>Bergabung</strong>
+                            <a href="#">Elite</a>
+                        </div>
+                        <div class="footer-link-item">
+                            <strong>Acara</strong>
+                            <a href="#">Nicoding/Events</a>
+                        </div>
+                        <div class="footer-link-item">
+                            <strong>Tambahan</strong>
+                            <a href="#">Challenge</a>
+                        </div>
+                        <div class="footer-link-item">
+                            <strong>Belajar Langsung</strong>
+                            <a href="#">Mentoring</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div><!-- END DARK SECTION -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>

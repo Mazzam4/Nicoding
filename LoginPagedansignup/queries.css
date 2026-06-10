@@ -1,0 +1,262 @@
+/* =============================================
+   AUTH PAGE — Responsive Queries
+   queries.css
+   ============================================= */
+
+/* ─────────────────────────────────────────────
+   BREAKPOINT: ≤ 1200px
+   Brand panel sedikit lebih sempit
+   ───────────────────────────────────────────── */
+@media (max-width: 1200px) {
+    .auth-container {
+        grid-template-columns: 420px 1fr;
+    }
+
+    .brand-inner {
+        padding: 44px 40px;
+    }
+
+    .brand-headline {
+        font-size: 2rem;
+    }
+}
+
+/* ─────────────────────────────────────────────
+   BREAKPOINT: ≤ 992px
+   Brand panel disembunyikan, form full-width
+   ───────────────────────────────────────────── */
+@media (max-width: 992px) {
+    .auth-container {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-brand-panel {
+        display: none;
+    }
+
+    .auth-form-panel {
+        min-height: 100vh;
+        padding: 80px 24px 60px;
+        background: var(--clr-bg);
+    }
+
+    .form-panel-inner {
+        max-width: 460px;
+    }
+
+    /* Floating mini-logo untuk mobile */
+    .auth-form-panel::before {
+        content: 'NicodinG';
+        position: fixed;
+        top: 28px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--clr-text-primary);
+        letter-spacing: -0.02em;
+        z-index: 10;
+    }
+}
+
+/* ─────────────────────────────────────────────
+   BREAKPOINT: ≤ 640px
+   Mobile optimizations
+   ───────────────────────────────────────────── */
+@media (max-width: 640px) {
+    .auth-form-panel {
+        padding: 76px 16px 48px;
+        align-items: flex-start;
+        padding-top: 88px;
+    }
+
+    .form-panel-inner {
+        max-width: 100%;
+        gap: 20px;
+    }
+
+    /* Tab Switcher */
+    .tab-switcher {
+        border-radius: 14px;
+    }
+
+    .tab-btn {
+        padding: 10px 16px;
+        font-size: 0.875rem;
+    }
+
+    /* Form wrapper */
+    .form-wrapper {
+        padding: 28px 22px 26px;
+        border-radius: var(--radius-lg);
+    }
+
+    .form-title-group {
+        margin-bottom: 22px;
+    }
+
+    .form-title-group h2 {
+        font-size: 1.4rem;
+    }
+
+    .form-title-group p {
+        font-size: 0.85rem;
+    }
+
+    /* Input row → stack vertically */
+    .input-row {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    /* Inputs */
+    .input-wrap input {
+        font-size: 1rem;
+        /* Prevent iOS zoom */
+        padding: 13px 16px 13px 40px;
+    }
+
+    /* Social buttons */
+    .social-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .btn-social {
+        padding: 13px 16px;
+    }
+
+    /* Primary button */
+    .btn-primary {
+        padding: 15px 20px;
+        font-size: 1rem;
+    }
+
+    /* Footer text */
+    .form-footer {
+        font-size: 0.82rem;
+    }
+}
+
+/* ─────────────────────────────────────────────
+   BREAKPOINT: ≤ 400px
+   Extra small devices
+   ───────────────────────────────────────────── */
+@media (max-width: 400px) {
+    .auth-form-panel {
+        padding: 80px 12px 40px;
+    }
+
+    .form-wrapper {
+        padding: 24px 18px 22px;
+    }
+
+    .form-title-group h2 {
+        font-size: 1.28rem;
+    }
+
+    .tab-btn {
+        font-size: 0.83rem;
+        padding: 9px 12px;
+    }
+
+    .btn-social span {
+        font-size: 0.83rem;
+    }
+}
+
+/* ─────────────────────────────────────────────
+   BREAKPOINT: ≥ 1440px
+   Large screens — brand panel lebih lebar
+   ───────────────────────────────────────────── */
+@media (min-width: 1440px) {
+    .auth-container {
+        grid-template-columns: 520px 1fr;
+    }
+
+    .brand-inner {
+        padding: 60px 56px;
+    }
+
+    .brand-headline {
+        font-size: 2.6rem;
+    }
+
+    .form-panel-inner {
+        max-width: 440px;
+    }
+}
+
+/* ─────────────────────────────────────────────
+   ACCESSIBILITY: Reduced Motion
+   ───────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+/* ─────────────────────────────────────────────
+   COLOR SCHEME: Dark Mode (opsional, auto)
+   ───────────────────────────────────────────── */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --clr-bg: #1c1c1e;
+        --clr-surface: #2c2c2e;
+        --clr-text-primary: #f5f5f7;
+        --clr-text-muted: #98989f;
+        --clr-text-placeholder: #636366;
+        --clr-border: rgba(255, 255, 255, 0.1);
+        --clr-border-focus: rgba(0, 113, 227, 0.5);
+        --clr-accent-light: rgba(0, 113, 227, 0.15);
+    }
+
+    .bg-mesh {
+        background:
+            radial-gradient(ellipse 80% 60% at 15% 10%, rgba(0, 113, 227, 0.1) 0%, transparent 60%),
+            radial-gradient(ellipse 60% 50% at 85% 90%, rgba(88, 86, 214, 0.08) 0%, transparent 60%);
+    }
+
+    .input-wrap input {
+        background: rgba(255, 255, 255, 0.05);
+        color: var(--clr-text-primary);
+    }
+
+    .input-wrap input:focus {
+        background: rgba(255, 255, 255, 0.07);
+    }
+
+    .btn-social {
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    .btn-social:hover {
+        background: rgba(255, 255, 255, 0.09);
+    }
+
+    .tab-switcher {
+        background: var(--clr-surface);
+    }
+
+    .tab-indicator {
+        background: #3a3a3c;
+        border-color: rgba(255, 255, 255, 0.08);
+    }
+
+    .divider span {
+        background: var(--clr-surface);
+    }
+
+    .checkmark {
+        background: rgba(255, 255, 255, 0.06);
+    }
+
+    /* Mini logo pseudo */
+    .auth-form-panel::before {
+        color: var(--clr-text-primary);
+    }
+}

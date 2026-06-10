@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - NicodinG</title>
+    <meta name="description" content="Checkout halaman Nicoding.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="queries.css">
+</head>
+
+<body>
+    <!-- PAGE LOADER -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- STICKY GLASS NAVBAR -->
+    <nav class="navbar-glass" id="navbarGlass">
+        <div class="navbar-glass-inner">
+            <div class="navbar-glass-logo">
+                <a href="../index.html" class="logo-link">
+                    <span class="logo-dot"></span>NicodinG
+                </a>
+            </div>
+            <div class="navbar-glass-progress">
+                <div class="progress-step active">
+                    <span class="step-num">1</span>
+                    <span class="step-label">Pilih Paket</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step active">
+                    <span class="step-num">2</span>
+                    <span class="step-label">Checkout</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step">
+                    <span class="step-num">3</span>
+                    <span class="step-label">Selesai</span>
+                </div>
+            </div>
+            <div class="navbar-glass-cta">
+                <a href="../PricingPage/index.html" class="btn-cancel-nav">
+                    <i class="fa-solid fa-xmark"></i>
+                    <span>Batal</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CHECKOUT SECTION -->
+    <main class="checkout-main">
+        <div class="container">
+            <div class="checkout-grid">
+
+                <!-- Left Column: Product Details & Selection -->
+                <div class="checkout-details">
+                    <a href="../PricingPage/index.html" class="back-link">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        <span>Kembali ke Pricing</span>
+                    </a>
+
+                    <div class="product-info-box">
+                        <div class="product-glow"></div>
+                        <div class="product-header">
+                            <span class="product-badge" id="productTypeBadge">
+                                <span class="badge-pulse"></span>
+                                Memuat...
+                            </span>
+                            <h1 class="product-title" id="productTitle">Memuat Paket...</h1>
+                            <p class="product-desc" id="productDesc">Silakan tunggu sebentar.</p>
+                        </div>
+
+                        <!-- Dynamic Content Area -->
+                        <div id="dynamicSelectionArea" class="dynamic-selection-area">
+                            <!-- JS will inject content -->
+                        </div>
+                    </div>
+
+                    <!-- Guarantees -->
+                    <div class="guarantee-box">
+                        <div class="guarantee-item">
+                            <div class="guarantee-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div>
+                                <h4>Pembayaran Aman</h4>
+                                <p>Transaksi dilindungi enkripsi 256-bit.</p>
+                            </div>
+                        </div>
+                        <div class="guarantee-item">
+                            <div class="guarantee-icon">
+                                <i class="fa-solid fa-clock-rotate-left"></i>
+                            </div>
+                            <div>
+                                <h4>Garansi 7 Hari</h4>
+                                <p>Uang kembali jika tidak puas.</p>
+                            </div>
+                        </div>
+                        <div class="guarantee-item">
+                            <div class="guarantee-icon">
+                                <i class="fa-solid fa-headset"></i>
+                            </div>
+                            <div>
+                                <h4>Support 24/7</h4>
+                                <p>Tim kami siap membantu kapan saja.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Order Summary -->
+                <div class="checkout-summary-col">
+                    <div class="checkout-summary-card">
+                        <div class="summary-header">
+                            <h3>Ringkasan Pesanan</h3>
+                            <span class="summary-icon-wrap">
+                                <i class="fa-solid fa-receipt"></i>
+                            </span>
+                        </div>
+
+                        <!-- Billing Toggle -->
+                        <div class="billing-toggle-container" id="billingToggleContainer" style="display: none;">
+                            <label class="billing-radio">
+                                <input type="radio" name="billing" value="monthly" checked>
+                                <span class="billing-content">
+                                    <span class="billing-title">Bulanan</span>
+                                    <span class="billing-sub">Fleksibel</span>
+                                </span>
+                            </label>
+                            <label class="billing-radio">
+                                <input type="radio" name="billing" value="yearly">
+                                <span class="billing-content">
+                                    <span class="billing-title">Tahunan</span>
+                                    <span class="badge-save">Hemat 40%</span>
+                                </span>
+                            </label>
+                        </div>
+
+                        <div class="summary-line">
+                            <span id="summaryItemName">Memuat...</span>
+                            <span id="summaryItemPrice">Rp 0</span>
+                        </div>
+                        <div class="summary-line discount" id="summaryDiscountLine" style="display: none;">
+                            <span><i class="fa-solid fa-tag"></i> Diskon Tahunan</span>
+                            <span id="summaryDiscount">- Rp 0</span>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-line total">
+                            <span>Total Pembayaran</span>
+                            <span id="summaryTotal">Rp 0</span>
+                        </div>
+
+                        <!-- Promo Code -->
+                        <div class="promo-section" id="promoSection">
+                            <button type="button" class="promo-toggle" id="promoToggle">
+                                <i class="fa-solid fa-ticket"></i>
+                                <span>Punya kode promo?</span>
+                                <i class="fa-solid fa-chevron-down promo-chevron"></i>
+                            </button>
+
+                            <!-- Wrapper konten yang akan di-toggle -->
+                            <div class="promo-content">
+                                <div class="promo-input-wrap" id="promoInputWrap">
+                                    <input type="text" id="promoInput" placeholder="Masukkan kode promo">
+                                    <button type="button" class="btn-apply-promo" id="applyPromoBtn">Terapkan</button>
+                                </div>
+
+                                <!-- Hint / Info kode promo -->
+                                <div class="promo-hint">
+                                    <span>Kode tersedia (Klik untuk pakai): </span>
+                                    <!-- Fitur auto-fill saat diklik -->
+                                    <span class="promo-badge"
+                                        onclick="document.getElementById('promoInput').value='NICODING10'">
+                                        NICODING10
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form class="checkout-form" id="checkoutForm">
+                            <div class="form-group">
+                                <label for="paymentMethod">Metode Pembayaran</label>
+                                <div class="payment-methods" id="paymentMethods">
+                                    <label class="payment-card">
+                                        <input type="radio" name="paymentMethod" value="bca" required>
+                                        <div class="payment-content">
+                                            <i class="fa-solid fa-building-columns"></i>
+                                            <span>BCA</span>
+                                        </div>
+                                    </label>
+                                    <label class="payment-card">
+                                        <input type="radio" name="paymentMethod" value="mandiri">
+                                        <div class="payment-content">
+                                            <i class="fa-solid fa-building-columns"></i>
+                                            <span>Mandiri</span>
+                                        </div>
+                                    </label>
+                                    <label class="payment-card">
+                                        <input type="radio" name="paymentMethod" value="qris">
+                                        <div class="payment-content">
+                                            <i class="fa-solid fa-qrcode"></i>
+                                            <span>QRIS</span>
+                                        </div>
+                                    </label>
+                                    <label class="payment-card">
+                                        <input type="radio" name="paymentMethod" value="gopay">
+                                        <div class="payment-content">
+                                            <i class="fa-solid fa-wallet"></i>
+                                            <span>GoPay</span>
+                                        </div>
+                                    </label>
+                                    <label class="payment-card">
+                                        <input type="radio" name="paymentMethod" value="cc">
+                                        <div class="payment-content">
+                                            <i class="fa-solid fa-credit-card"></i>
+                                            <span>Kartu</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-checkout" id="btnCheckout">
+                                <span class="btn-text">
+                                    <i class="fa-solid fa-lock"></i>
+                                    Bayar Sekarang
+                                </span>
+                                <span class="btn-loader"></span>
+                            </button>
+                        </form>
+                        <p class="terms-text">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            Dengan melanjutkan, Anda menyetujui <a href="#">Syarat & Ketentuan</a> Nicoding.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- TOAST NOTIFICATION CONTAINER -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- MODAL CONFIRMATION -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-box" id="modalBox">
+            <div class="modal-icon" id="modalIcon">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h2 class="modal-title" id="modalTitle">Berhasil!</h2>
+            <p class="modal-desc" id="modalDesc">Pesanan Anda telah diproses.</p>
+            <div class="modal-actions">
+                <button class="modal-btn modal-btn-secondary" id="modalCancel">Batal</button>
+                <button class="modal-btn modal-btn-primary" id="modalConfirm">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

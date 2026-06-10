@@ -1,0 +1,288 @@
+/* =============================================
+   RESPONSIVE QUERIES
+============================================= */
+
+/* Tablet landscape */
+@media(max-width:1024px) {
+    .navbar-glass-inner {
+        padding: 0 40px
+    }
+
+    .navbar-glass-links {
+        gap: 20px
+    }
+
+    .glass-link {
+        font-size: 0.82rem
+    }
+
+    .hero {
+        padding: 120px 40px 80px
+    }
+
+    .lp-inner,
+    .why-inner,
+    .faq-inner,
+    .footer-inner {
+        padding: 0 40px
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .lp-cards {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr))
+    }
+}
+
+/* Tablet portrait */
+@media(max-width:768px) {
+    .hamburger-btn {
+        display: flex !important
+    }
+
+    .navbar-glass-links {
+        display: none !important
+    }
+
+    .navbar-glass-cta {
+        display: none !important
+    }
+
+    .navbar-glass-inner {
+        padding: 0 20px;
+        justify-content: space-between
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 100px 24px 60px
+    }
+
+    .hero-title {
+        font-size: 2.2rem
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem
+    }
+
+    .hero-stats {
+        gap: 32px
+    }
+
+    .stat-number {
+        font-size: 1.6rem
+    }
+
+    .lp-inner,
+    .why-inner,
+    .footer-inner {
+        padding: 0 24px
+    }
+
+    .faq-inner {
+        padding: 0 24px
+    }
+
+    .lp-tabs {
+        justify-content: flex-start;
+        padding: 0 4px
+    }
+
+    .lp-tab {
+        padding: 8px 18px;
+        font-size: 0.8rem
+    }
+
+    .path-info-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 24px 20px;
+        gap: 16px
+    }
+
+    .path-meta-info {
+        justify-content: center
+    }
+
+    .lp-cards {
+        grid-template-columns: 1fr
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px
+    }
+
+    .learning-paths {
+        padding: 80px 0 100px
+    }
+
+    .why-section,
+    .faq-section {
+        padding: 80px 0
+    }
+}
+
+/* Mobile */
+@media(max-width:576px) {
+    .navbar-glass-inner {
+        height: 52px;
+        padding: 0 16px
+    }
+
+    .logo-link {
+        font-size: 1.05rem
+    }
+
+    .hamburger-btn {
+        width: 36px;
+        height: 36px
+    }
+
+    .hamburger-btn span {
+        width: 18px
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 90px 20px 50px
+    }
+
+    .hero-eyebrow {
+        font-size: 0.72rem
+    }
+
+    .hero-title {
+        font-size: 1.9rem
+    }
+
+    .hero-subtitle {
+        font-size: 0.9rem;
+        margin-bottom: 36px
+    }
+
+    .hero-stats {
+        gap: 24px;
+        flex-wrap: wrap;
+        justify-content: center
+    }
+
+    .stat-number {
+        font-size: 1.4rem
+    }
+
+    .stat-label {
+        font-size: 0.72rem
+    }
+
+    .lp-inner,
+    .why-inner,
+    .faq-inner,
+    .footer-inner {
+        padding: 0 16px
+    }
+
+    .section-title {
+        font-size: 1.6rem
+    }
+
+    .lp-tab {
+        padding: 8px 14px;
+        font-size: 0.78rem
+    }
+
+    .course-card {
+        padding: 22px
+    }
+
+    .course-title {
+        font-size: 1rem
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr
+    }
+
+    .why-card {
+        padding: 28px 22px
+    }
+
+    .faq-question {
+        font-size: 0.88rem;
+        padding: 16px 0
+    }
+
+    .faq-answer p {
+        font-size: 0.82rem
+    }
+
+    .path-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 14px;
+        font-size: 1.2rem
+    }
+
+    .path-name {
+        font-size: 1.15rem
+    }
+
+    .path-desc {
+        font-size: 0.82rem
+    }
+}
+
+/* Small mobile */
+@media(max-width:380px) {
+    .navbar-glass-inner {
+        padding: 0 12px;
+        height: 48px
+    }
+
+    .logo-link {
+        font-size: 0.95rem
+    }
+
+    .hero {
+        padding: 80px 16px 40px
+    }
+
+    .hero-title {
+        font-size: 1.65rem
+    }
+
+    .hero-stats {
+        gap: 20px
+    }
+
+    .lp-inner,
+    .why-inner,
+    .faq-inner,
+    .footer-inner {
+        padding: 0 12px
+    }
+
+    .section-title {
+        font-size: 1.4rem
+    }
+
+    .course-card {
+        padding: 18px
+    }
+
+    .course-title {
+        font-size: 0.95rem
+    }
+
+    .meta-item {
+        font-size: 0.72rem
+    }
+
+    .btn-belajar {
+        font-size: 0.72rem;
+        padding: 5px 12px
+    }
+}

@@ -1,0 +1,85 @@
+/* ============================================= 
+   RESPONSIVE - BOOTCAMP PAGE
+============================================= */
+
+@media (max-width: 1024px) {
+    .container { padding: 0 40px; }
+    .navbar-glass-inner { padding: 0 40px; }
+    .program-grid { grid-template-columns: repeat(2, 1fr); }
+    .journey-timeline { grid-template-columns: repeat(2, 1fr); }
+    .jobconnect-layout { gap: 48px; }
+    .hiring-logos { grid-template-columns: repeat(4, 1fr); }
+    .hiring-logo-item img { max-height: 52px; }
+    
+    .bc-hero-stats-panel {
+        padding: 18px 26px;
+        border-radius: 24px;
+    }
+    .bc-hero-stats { gap: 32px; }
+}
+
+@media (max-width: 768px) {
+    .container { padding: 0 24px; }
+    .navbar-glass-inner { padding: 0 20px; justify-content: space-between; }
+    .navbar-glass-links { display: none !important; }
+    .navbar-glass-cta { display: none !important; }
+    .hamburger-btn { display: flex !important; }
+
+    .bc-hero-content { padding: 100px 20px 60px; }
+    .bc-hero-title { font-size: 3rem; }
+    .bc-hero-stats-panel {
+        padding: 16px 20px;
+        border-radius: 20px;
+        gap: 12px;
+        margin-top: 32px;
+    }
+    .bc-hero-stats { gap: 20px; }
+    .stat-number { font-size: 1.5rem; }
+    .stat-label { font-size: 0.75rem; }
+    .stat-divider { height: 28px; }
+
+    .bc-overview, .bc-journey, .bc-portfolio, .bc-hiring, .bc-jobconnect, .bc-testimoni, .bc-cta {
+        padding: 80px 0;
+    }
+
+    .program-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+    .journey-timeline { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+    .portfolio-showcase { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+    .testimoni-grid { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto; }
+    .hiring-logos { grid-template-columns: repeat(3, 1fr); }
+    .hiring-logo-item img { max-height: 48px; }
+    .jobconnect-layout { grid-template-columns: 1fr; gap: 40px; }
+    .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+    .cta-box { padding: 48px 28px; border-radius: 20px; }
+    .bc-section-title { font-size: 1.8rem; }
+}
+
+@media (max-width: 480px) {
+    .container { padding: 0 16px; }
+    .navbar-glass-inner { padding: 0 16px; height: 50px; }
+    .logo-link { font-size: 1.05rem; }
+    .bc-hero-content { padding: 80px 16px 48px; }
+    .bc-hero-title { font-size: 2.4rem; }
+    .bc-hero-subtitle { font-size: 0.9rem; }
+    .bc-hero-actions { flex-direction: column; align-items: center; }
+    .bc-hero-stats-panel {
+        display: flex;
+        flex-direction: column;
+        padding: 14px 16px;
+        border-radius: 16px;
+        gap: 16px;
+        margin-top: 24px;
+        background: rgba(255, 255, 255, 0.15);
+    }
+    .bc-hero-stats { 
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+    .stat-number { font-size: 1.2rem; }
+    .stat-label { font-size: 0.7rem; }
+    .stat-divider { width: 40px; height: 1px; }
+    .hiring-logos { grid-template-columns: repeat(2, 1fr); }
+    .hiring-logo-item img { max-height: 42px; }
+    .mobile-menu-links a { font-size: 1.4rem; }
+    .cta-actions { flex-direction: column; align-items: center; }
+}
